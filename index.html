@@ -3,28 +3,28 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>ResonAnza · Qualidade da água onde o dado não chega</title>
-<meta name="description" content="Protocolo de calibração para a água de cacimbas e poços rasos no Pará: agentes comunitários, kits de baixo custo, frasco rastreável, referência de laboratório e correção estatística do erro do kit.">
+<title>ResonAnza · Inteligência do subsolo com dado público</title>
+<meta name="description" content="Base própria de poços públicos de petróleo e de água (ANP, REATE, SIAGAS), lida e corrigida com métodos próprios e incerteza declarada. Primeiro uso: a qualidade da água de cacimbas e a triagem de poços de petróleo perto de água doce.">
 <meta name="theme-color" content="#04140f">
 <link rel="icon" type="image/png" href="favicon.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://resonanza.com.br/">
 <meta property="og:site_name" content="ResonAnza">
-<meta property="og:title" content="ResonAnza · Qualidade da água onde o dado não chega">
-<meta property="og:description" content="Agente comunitário, kit de baixo custo, frasco rastreável, referência de laboratório e correção estatística do erro do kit, para a água de cacimbas e poços rasos no Pará.">
+<meta property="og:title" content="ResonAnza · Inteligência do subsolo com dado público">
+<meta property="og:description" content="Base própria de poços públicos de petróleo e de água (ANP, REATE, SIAGAS), lida e corrigida com métodos próprios e incerteza declarada. Primeiro uso: a qualidade da água de cacimbas e a triagem de poços de petróleo perto de água doce.">
 <meta property="og:image" content="https://resonanza.com.br/og.jpg?v=agua">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="ResonAnza · Qualidade da água onde o dado não chega">
 <meta property="og:locale" content="pt_BR">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="ResonAnza · Qualidade da água onde o dado não chega">
-<meta name="twitter:description" content="Protocolo de calibração para a água de cacimbas e poços rasos no Pará: agentes comunitários, kits de baixo custo e referência de laboratório.">
+<meta name="twitter:title" content="ResonAnza · Inteligência do subsolo com dado público">
+<meta name="twitter:description" content="Base própria de poços públicos de petróleo e de água (ANP, REATE, SIAGAS), lida e corrigida com métodos próprios e incerteza declarada. Primeiro uso: a qualidade da água de cacimbas e a triagem de poços de petróleo perto de água doce.">
 <meta name="twitter:image" content="https://resonanza.com.br/og.jpg?v=agua">
 <link rel="canonical" href="https://resonanza.com.br/">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Organization","name":"ResonAnza","url":"https://resonanza.com.br/","logo":"https://resonanza.com.br/logo.png","email":"contato@resonanza.com.br","taxID":"67.046.121/0001-45","description":"Protocolo de calibração estatística para a qualidade da água de cacimbas e poços rasos no Pará: agentes comunitários, kits de baixo custo, frasco rastreável, referência de laboratório e correção do erro do kit.","address":{"@type":"PostalAddress","addressLocality":"Belém","addressRegion":"PA","addressCountry":"BR"},"contactPoint":{"@type":"ContactPoint","contactType":"sales","email":"contato@resonanza.com.br","telephone":"+55-91-99287-5776","availableLanguage":["pt-BR"]}}
+{"@context":"https://schema.org","@type":"Organization","name":"ResonAnza","url":"https://resonanza.com.br/","logo":"https://resonanza.com.br/logo.png","email":"contato@resonanza.com.br","taxID":"67.046.121/0001-45","description":"Base própria de poços públicos de petróleo e de água (ANP, REATE, SIAGAS), lida e corrigida com métodos próprios e incerteza declarada. Primeiro uso: a qualidade da água de cacimbas e a triagem de poços de petróleo perto de água doce.","address":{"@type":"PostalAddress","addressLocality":"Belém","addressRegion":"PA","addressCountry":"BR"},"contactPoint":{"@type":"ContactPoint","contactType":"sales","email":"contato@resonanza.com.br","telephone":"+55-91-99287-5776","availableLanguage":["pt-BR"]}}
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -296,6 +296,14 @@ footer .wrap { display: flex; justify-content: space-between; gap: 18px; flex-wr
   .wa span { display: none; }
   footer { padding-bottom: 100px; }
 }
+.stats.plat { margin-top: 48px; }
+.stats.plat .grid { grid-template-columns: repeat(4, 1fr); }
+.stats.plat .stat p { max-width: 26ch; }
+.who.q4 { grid-template-columns: repeat(2, 1fr); }
+#agua .head p + p { margin-top: 14px; }
+@media (max-width: 900px) {
+  .stats.plat .grid, .who.q4 { grid-template-columns: 1fr; }
+}
 </style>
 <script>document.documentElement.classList.add("js")</script>
 </head>
@@ -305,7 +313,7 @@ footer .wrap { display: flex; justify-content: space-between; gap: 18px; flex-wr
   <div class="wrap">
     <a class="brand" href="#topo"><img src="logo.png" alt="">RESONANZA</a>
     <div class="links">
-      <a href="#problema">Problema</a><a href="#protocolo">Protocolo</a><a href="#evidencia">Evidência</a><a href="#para-quem">Para quem</a><a href="#frentes">Frentes</a>
+      <a href="#plataforma">Plataforma</a><a href="#triagem">Triagem</a><a href="#agua">Água</a><a href="#evidencia">Evidência</a><a href="#frentes">Frentes</a>
     </div>
     <a class="btn" href="#contato">Fale conosco</a>
   </div>
@@ -315,18 +323,99 @@ footer .wrap { display: flex; justify-content: space-between; gap: 18px; flex-wr
   <section class="hero">
     <div class="wrap">
       <div>
-        <div class="kicker" data-reveal>Qualidade da água · Pará</div>
-        <h1 data-reveal>Qualidade da água <span class="grad">onde o dado não chega.</span></h1>
-        <p class="lede" data-reveal>No Pará, cerca de 208 mil domicílios tiram água de cacimba ou poço raso em setores com fossa rudimentar (estimativa a partir do Censo 2022), e os cadastros oficiais quase não chegam a essas fontes.</p>
-        <p class="lede" data-reveal>A ResonAnza desenvolve um <strong>protocolo de calibração</strong>: agentes comunitários medem com kits de baixo custo, cada amostra tem frasco rastreável, cerca de 1 em cada 10 vai a um laboratório habilitado como referência, e um método estatístico estima e corrige o erro do kit.</p>
+        <div class="kicker" data-reveal>Inteligência do subsolo · dado público</div>
+        <h1 data-reveal>Dado público do subsolo, <span class="grad">pronto para decidir.</span></h1>
+        <p class="lede" data-reveal>O Brasil publica dezenas de milhares de poços de petróleo e de água, em PDF escaneado, perfil e cadastro, cada um num lugar. A ResonAnza junta esse acervo numa <strong>base própria</strong>, lida e corrigida com métodos próprios, com a fonte e a incerteza de cada número.</p>
+        <p class="lede" data-reveal>O primeiro uso é a água: a <strong>qualidade da água de cacimbas</strong>, onde a vigilância quase não chega, e a <strong>triagem de poços de petróleo perto de água doce</strong>.</p>
         <div class="cta" data-reveal>
-          <a class="btn solid" href="#protocolo">Veja o protocolo <span aria-hidden="true">→</span></a>
-          <a class="btn" href="#problema">O problema</a>
+          <a class="btn solid" href="#plataforma">Veja a plataforma <span aria-hidden="true">→</span></a>
+          <a class="btn" href="#agua">Primeiro uso: a água</a>
         </div>
-        <p class="note" data-reveal>Estágio: TRL 4 · o protocolo ainda não foi aplicado em campo · piloto de 30 cacimbas planejado</p>
+        <p class="note" data-reveal>Estágio: base em produção desde 27/11/2026 · triagem disponível para piloto · protocolo de campo ainda não aplicado, piloto de 30 cacimbas planejado</p>
       </div>
       <div class="stage" aria-hidden="true">
         <canvas id="field"></canvas>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="plataforma">
+    <div class="wrap">
+      <div class="head" data-reveal>
+        <div class="kicker">A plataforma</div>
+        <h2>Um acervo público disperso, transformado numa base que <span class="grad">ajuda a decidir.</span></h2>
+        <p>Poço de petróleo e poço d'água ficam em cadastros separados, muitos em PDF escaneado dos anos 1970 a 1990. A ResonAnza baixa, lê, corrige e cruza esse acervo numa base própria. Cada número guarda a fonte e diz se foi medido ou estimado.</p>
+      </div>
+    </div>
+    <div class="stats plat">
+      <div class="wrap">
+        <div class="grid">
+          <div class="stat" data-reveal><div class="n">31.348</div><p>poços de petróleo e gás do cadastro da ANP, limpos e unificados, com a fonte de cada valor</p></div>
+          <div class="stat" data-reveal><div class="n">~69<small>mil</small></div><p>arquivos públicos de poços terrestres do REATE (perfis e relatórios), cerca de 260 GB, inventariados por bacia</p></div>
+          <div class="stat" data-reveal><div class="n">156<small>mil</small></div><p>poços d'água do SIAGAS, em 25 UFs, normalizados para cruzar com os poços de petróleo</p></div>
+          <div class="stat" data-reveal><div class="n">30<small>min</small></div><p>é o intervalo da máquina que baixa, lê, testa e atualiza a base sozinha, desde 27/11/2026</p></div>
+        </div>
+      </div>
+    </div>
+    <div class="wrap">
+      <div class="cards">
+        <article class="card panel" data-reveal>
+          <span class="tag">Base curada</span>
+          <svg class="ico" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="24" cy="11" rx="14" ry="5"/><path d="M10 11v26c0 2.8 6.3 5 14 5s14-2.2 14-5V11"/><path d="M10 24c0 2.8 6.3 5 14 5s14-2.2 14-5" stroke="#fbbf24"/></svg>
+          <h3>Dado público, curadoria própria</h3>
+          <p>Relatório, perfil e ficha de cada poço mesclados campo a campo, com identidade por bacia e poço. As armadilhas da fonte ficam documentadas e fora dos resultados, como um campo chamado "gradiente" que não é gradiente e temperaturas que nunca foram medidas.</p>
+        </article>
+        <article class="card panel" data-reveal>
+          <span class="tag">Métodos próprios</span>
+          <svg class="ico" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 40h36"/><path d="M8 34c6-1 8-12 14-16s10 2 18-10" stroke="#fbbf24"/><path d="M8 28c6-1 8-10 14-14s10 2 18-8" opacity=".45"/><path d="M8 40V8"/></svg>
+          <h3>Correção, mapa e incerteza</h3>
+          <p>Correção da temperatura de fundo de poço (Horner) com regras de qualidade, mapas por processo gaussiano com um peso diferente para cada fonte de dado, e um protocolo de teste cego com o critério de aprovação fixado antes do resultado.</p>
+        </article>
+        <article class="card panel" data-reveal>
+          <span class="tag">Máquina</span>
+          <svg class="ico" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M38 24a14 14 0 1 1-4.1-9.9"/><path d="M38 8v8h-8"/><path d="M24 17v7l5 3" stroke="#fbbf24"/></svg>
+          <h3>Roda sozinha e retoma de onde parou</h3>
+          <p>IA lê o PDF escaneado e devolve dado em formato conferido. Leitores próprios abrem os perfis AGP, LAS e DLIS. Os downloads aguentam portal instável, e cada etapa salva o seu estado: se cair no meio, a máquina continua de onde parou.</p>
+        </article>
+      </div>
+      <p class="note" style="margin-top: 22px">Os dados são públicos (ANP, REATE, Serviço Geológico do Brasil, IBGE e Ministério da Saúde). A curadoria, os métodos e a máquina são da ResonAnza. A arquitetura e o módulo de correção de Horner, com testes, estão abertos em <a href="https://github.com/prinny2/resonanza-architecture" target="_blank" rel="noopener">resonanza-architecture</a>.</p>
+    </div>
+  </section>
+
+  <section class="block" id="triagem">
+    <div class="wrap">
+      <div class="head" data-reveal>
+        <div class="kicker">Primeiro uso · risco hídrico</div>
+        <h2>Poços de petróleo perto de água doce: <span class="grad">onde medir primeiro.</span></h2>
+        <p>Cruzamos a situação de 24.059 poços de petróleo em terra com 138.990 poços d'água do SIAGAS que têm condutividade medida, num raio de 1 km. O resultado é uma lista, com mapa e prioridade, de onde provar primeiro que o aquífero está protegido.</p>
+      </div>
+    </div>
+    <div class="stats plat">
+      <div class="wrap">
+        <div class="grid">
+          <div class="stat" data-reveal><div class="n">1.012</div><p>poços de petróleo abandonados a até 1 km de um poço de água doce</p></div>
+          <div class="stat" data-reveal><div class="n">268</div><p>poços de injeção ou descarte a até 1 km de um poço de água doce</p></div>
+          <div class="stat" data-reveal><div class="n">60</div><p>dos abandonados ficam em bacias da Amazônia (Solimões, Amazonas e Acre)</p></div>
+          <div class="stat" data-reveal><div class="n">20</div><p>bacias sedimentares com pelo menos um caso</p></div>
+        </div>
+      </div>
+    </div>
+    <div class="wrap">
+      <div class="panel resp" data-reveal style="margin-top: 40px">
+        <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="24" cy="24" r="17"/><path d="M24 15v11"/><path d="M24 32v.01" stroke-width="3"/></svg>
+        <p><strong>Proximidade é triagem, não prova de ligação hidráulica.</strong> A água doce é estimada pela condutividade do SIAGAS (sólidos totais de até 500 mg/L). A entrega diz onde medir primeiro, para operadoras, órgãos ambientais e a vigilância decidirem com dado. Disponível para piloto; ainda sem cliente.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="agua" style="padding-bottom: 48px">
+    <div class="wrap">
+      <div class="head" data-reveal>
+        <div class="kicker">Primeiro uso · água de cacimba</div>
+        <h2>Qualidade da água <span class="grad">onde o dado não chega.</span></h2>
+        <p>No Pará, cerca de 208 mil domicílios tiram água de cacimba ou poço raso em setores com fossa rudimentar (estimativa a partir do Censo 2022), e os cadastros oficiais quase não chegam a essas fontes.</p>
+        <p>Para essas casas, a ResonAnza desenvolve um <strong>protocolo de calibração</strong>: agentes comunitários medem com kits de baixo custo, cada amostra tem frasco rastreável, cerca de 1 em cada 10 vai a um laboratório habilitado como referência, e um método estatístico estima e corrige o erro do kit.</p>
+        <div class="cta" style="margin-top: 26px"><a class="btn solid" href="#protocolo">Veja o protocolo <span aria-hidden="true">→</span></a></div>
       </div>
     </div>
   </section>
@@ -456,11 +545,23 @@ footer .wrap { display: flex; justify-content: space-between; gap: 18px; flex-wr
   <section class="block" id="evidencia">
     <div class="wrap">
       <div class="head" data-reveal>
-        <div class="kicker">Estágio atual · TRL 4</div>
+        <div class="kicker">Estágio atual</div>
         <h2>O que já existe, e o que ainda não.</h2>
-        <p>Componentes desenvolvidos e avaliados em ambiente controlado. O piloto levará o protocolo integrado (coleta, kit, referência de laboratório e calibração) a ambiente real.</p>
+        <p>A base e a triagem já rodam. Os componentes do protocolo de campo foram avaliados em ambiente controlado (TRL 4), e o piloto vai levar o protocolo integrado (coleta, kit, referência de laboratório e calibração) a ambiente real.</p>
       </div>
       <div class="studies">
+        <article class="panel study" data-reveal>
+          <div class="meta"><span class="tag">Em produção</span>ANP · REATE · SIAGAS</div>
+          <h3>Base e máquina</h3>
+          <p>Desde 27/11/2026 o pipeline roda sozinho: baixa o acervo, lê relatórios e perfis, roda os testes e atualiza a base e o mapa a cada 30 minutos. Um teste de interromper no meio e retomar passou. O código da plataforma tem 637 testes automatizados.</p>
+          <p class="src">É a base dos produtos. Não é vendida sozinha.</p>
+        </article>
+        <article class="panel study" data-reveal>
+          <div class="meta"><span class="tag">Funcional</span>24.059 × 138.990 poços</div>
+          <h3>Triagem de risco hídrico</h3>
+          <p>Cruzamento de cada poço de petróleo em terra com os poços d'água doce do SIAGAS num raio de 1 km, refeito para qualquer bacia sem trabalho de campo. Resultado atual: 1.012 abandonados e 268 de injeção ou descarte, em 20 bacias.</p>
+          <p class="src">É triagem por proximidade. Não demonstra contaminação nem ligação hidráulica.</p>
+        </article>
         <article class="panel study" data-reveal>
           <div class="meta"><span class="tag">Validado às cegas</span>RMB · SIAGAS</div>
           <h3>Modelo de acidez da água de poço</h3>
@@ -503,12 +604,13 @@ footer .wrap { display: flex; justify-content: space-between; gap: 18px; flex-wr
       <div class="head" data-reveal>
         <div class="kicker">Para quem</div>
         <h2>Quem pode usar esse dado.</h2>
-        <p>São usuários potenciais. A disposição para contratar, o preço e o caminho de contratação ainda não estão validados: são hipóteses que o piloto vai testar.</p>
+        <p>São usuários potenciais. A disposição para contratar, o preço e o caminho de contratação ainda não estão validados: são hipóteses que os pilotos vão testar.</p>
       </div>
-      <div class="who">
+      <div class="who q4">
         <div data-reveal><h3>Vigilância municipal da qualidade da água</h3><p>O Vigiagua já coleta análises dessas soluções e tem a obrigação de vigiá-las. O protocolo pode gerar dado onde o cadastro oficial quase não chega, com os resultados críticos encaminhados à própria vigilância.</p></div>
         <div data-reveal><h3>Secretarias de saúde e de meio ambiente</h3><p>Diagnóstico por lote ou setor para orientar o investimento público para a solução certa em cada casa, em vez de tratar todas as fontes do mesmo jeito.</p></div>
         <div data-reveal><h3>Operadores de saneamento</h3><p>Retrato das soluções individuais de abastecimento por lote ou setor: coleta pelos agentes, referência de laboratório, correção estatística e orientação por casa.</p></div>
+        <div data-reveal><h3>Operadoras de petróleo e gás em terra</h3><p>A triagem dos poços abandonados ou de injeção perto de água doce, para priorizar onde monitorar o aquífero e onde comprovar o abandono. Serve também a órgãos ambientais.</p></div>
       </div>
     </div>
   </section>
@@ -524,13 +626,13 @@ footer .wrap { display: flex; justify-content: space-between; gap: 18px; flex-wr
         <article class="panel study" data-reveal>
           <div class="meta"><span class="tag">Disponível para pilotos</span>dados públicos medidos</div>
           <h3>ResonAnza Intelligence</h3>
-          <p>Inteligência hidrogeológica: cartografia, risco hídrico e monitoramento de aquíferos, a partir de dados públicos medidos (IBGE, SIAGAS, SISAGUA, ANA e ANP). O protocolo de qualidade da água desta página faz parte desta frente.</p>
+          <p>Inteligência hidrogeológica sobre a base da plataforma: qualidade da água de cacimbas, triagem de risco hídrico perto de poços de petróleo e monitoramento de aquíferos, a partir de dados públicos medidos (IBGE, SIAGAS, SISAGUA, ANA e ANP).</p>
           <p class="src">Ainda sem cliente pagante. Cada número informa de onde veio e se foi medido ou estimado.</p>
         </article>
         <article class="panel study" data-reveal>
           <div class="meta"><span class="tag">Em validação</span>pesquisa</div>
           <h3>ResonAnza Deep</h3>
-          <p>Pesquisa sobre a água em profundidade, a partir dos perfis de poços de petróleo que já são públicos. É uma hipótese em validação.</p>
+          <p>Pesquisa sobre a salinidade da água em profundidade, lida nos perfis de poços de petróleo que já são públicos. Hoje: 13 pares em 11 poços, selo PROMISSOR, com amostra pequena. Vira produto só com cerca de 30 pares em pelo menos 10 poços e 2 bacias.</p>
           <p class="src">Não é oferecida como produto até passar por teste às cegas e por revisão independente.</p>
         </article>
       </div>
@@ -559,7 +661,8 @@ footer .wrap { display: flex; justify-content: space-between; gap: 18px; flex-wr
       <ul class="sources">
         <li data-reveal><b>População e saneamento</b><a href="https://censo2022.ibge.gov.br/" target="_blank" rel="noopener">IBGE · Censo Demográfico 2022</a><p>Fonte de água e destino do esgoto dos domicílios, por setor censitário, em todo o país. Base das estimativas de exposição.</p></li>
         <li data-reveal><b>Vigilância da água</b><a href="https://dadosabertos.saude.gov.br/dataset?q=sisagua" target="_blank" rel="noopener">Ministério da Saúde · SISAGUA</a><p>Cadastro e vigilância de soluções alternativas individuais, de 2022 a 2026, em Itaituba, Marabá e Novo Repartimento.</p></li>
-        <li data-reveal><b>Poços</b><span>Serviço Geológico do Brasil · SIAGAS</span><p>Cadastro de poços com pH e profundidade. Base do teste às cegas na RMB e da química de cada território.</p></li>
+        <li data-reveal><b>Poços de petróleo</b><span>ANP · cadastro de poços e acervo REATE</span><p>Cadastro de poços (31.348) e perfis e relatórios públicos de poços terrestres (cerca de 69 mil arquivos). Base da plataforma e da triagem de risco hídrico.</p></li>
+        <li data-reveal><b>Poços d'água</b><span>Serviço Geológico do Brasil · SIAGAS</span><p>Cadastro de poços com pH, condutividade e profundidade. Base do teste às cegas na RMB, da química de cada território e da triagem.</p></li>
         <li data-reveal><b>Potabilidade</b><a href="https://bvsms.saude.gov.br/bvs/saudelegis/gm/2021/prt0888_07_05_2021.html" target="_blank" rel="noopener">Ministério da Saúde · Portaria GM/MS 888/2021</a><p>Padrão de potabilidade. Limites usados nas regras de orientação por casa, como o de nitrato (10 mg/L como N).</p></li>
       </ul>
     </div>
@@ -568,7 +671,7 @@ footer .wrap { display: flex; justify-content: space-between; gap: 18px; flex-wr
   <section class="contact" id="contato">
     <div class="wrap" data-reveal>
       <div class="kicker">Contato</div>
-      <h2>Vamos conversar sobre <span class="grad">a água do seu município</span>.</h2>
+      <h2>Vamos conversar sobre <span class="grad">a água do seu território</span>.</h2>
       <a class="mail" href="mailto:contato@resonanza.com.br?subject=Contato%20pelo%20site">contato@resonanza.com.br <span aria-hidden="true">→</span></a>
       <div class="ctas">
         <a class="btn wa-inline" href="https://wa.me/5591992875776?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20ResonAnza." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.91-4.45 9.91-9.91A9.85 9.85 0 0 0 12.04 2Zm0 18.15c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.26 8.26 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.55-3.7 8.23-8.24 8.23Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.12-.16.25-.64.81-.78.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.13-.15.17-.25.25-.42.08-.16.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.1-.22-.16-.47-.28Z"/></svg>Conversar no WhatsApp</a>

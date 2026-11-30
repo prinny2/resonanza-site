@@ -89,8 +89,8 @@ nav .wrap { display: flex; align-items: center; justify-content: space-between; 
 .links { display: flex; gap: 30px; font-size: 14px; color: var(--muted); }
 .links a:hover { color: var(--ink); }
 .btn {
-  display: inline-flex; align-items: center; gap: 10px; padding: 12px 20px; border-radius: 999px;
-  font: 500 14px/1 var(--sans); border: 1px solid var(--line2); background: none; cursor: pointer; transition: .25s;
+  display: inline-flex; align-items: center; justify-content: center; gap: 10px; padding: 12px 20px; border-radius: 999px;
+  min-height: 44px; font: 500 14px/1 var(--sans); border: 1px solid var(--line2); background: none; cursor: pointer; transition: .25s;
 }
 .btn:hover { border-color: var(--em); box-shadow: 0 0 0 4px rgba(52, 211, 153, .08); }
 .btn.solid { background: linear-gradient(100deg, var(--gold), var(--em)); color: #03130d; border: 0; font-weight: 600; }
@@ -289,6 +289,10 @@ footer .wrap { display: flex; justify-content: space-between; gap: 18px; flex-wr
   .brand { letter-spacing: .16em; font-size: 13px; }
   .data .panel { padding: 20px 16px 18px; }
   .hero h1 { font-size: 42px; }
+  .stage { max-width: 156px; }
+  .hero .lede { margin-top: 16px; }
+  .hero .lede + .lede { margin-top: 10px; }
+  .cta { margin-top: 20px; }
   .kicker { letter-spacing: .14em; }
   .pnode { font-size: 11px; letter-spacing: -.01em; }
   .resp { flex-direction: column; gap: 12px; padding: 20px 18px; }

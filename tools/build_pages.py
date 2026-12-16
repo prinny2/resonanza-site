@@ -135,6 +135,8 @@ def cta_block(depth, heading_en, heading_pt, lead_en="", lead_pt=""):
 def head(depth, rel, title_en, title_pt, desc_en, desc_pt, schema, articles=False, noindex=False, og_type="website", locale_pt_alt=True):
     pre = "../" * depth
     url = f"{SITE}/{rel}"
+    if rel and not rel.endswith("/"):
+        url += "/"
     robots = '<meta name="robots" content="noindex,follow">\n' if noindex else ""
     alt_pt = f"{url}?lang=pt"
     og_title = title_en.split(" | ")[0]
@@ -190,6 +192,8 @@ def breadcrumbs_schema(trail):
 
 def webpage_schema(rel, name, desc, trail):
     url = f"{SITE}/{rel}"
+    if rel and not rel.endswith("/"):
+        url += "/"
     return {
         "@context": "https://schema.org",
         "@graph": [
@@ -202,7 +206,7 @@ def webpage_schema(rel, name, desc, trail):
 
 
 def page(rel, depth, current, title_en, title_pt, desc_en, desc_pt, body, name_en, trail_extra=None, **kw):
-    trail = [("ResonAnza", SITE + "/")] + (trail_extra or []) + [(name_en, f"{SITE}/{rel}")]
+    trail = [("ResonAnza", SITE + "/")] + (trail_extra or []) + [(name_en, f"{SITE}/{rel}" + ("" if (not rel or rel.endswith("/")) else "/"))]
     schema = kw.pop("schema", None) or webpage_schema(rel, name_en, desc_en, trail)
     pre = "../" * depth
     out = head(depth, rel, title_en, title_pt, desc_en, desc_pt, schema, **kw)
@@ -498,7 +502,7 @@ def build_orquestra():
   <div class="card feat">{T("Every value has an origin", "Todo valor tem origem", "h3")}{P("File, page and method are stored with the value, and four labels say whether it was measured, extracted, calculated or inferred.", "Arquivo, página e método ficam guardados com o valor, e quatro selos dizem se foi medido, extraído, calculado ou inferido.")}</div>
   <div class="card feat">{T("Negative results are recorded", "Resultados negativos são registrados", "h3")}{P("Decisions, corrections and paused lines are logged. See the research page.", "Decisões, correções e linhas pausadas são registradas. Veja a página de pesquisa.")}</div>
  </div>
- <p style="margin-top:16px"><a href="../pesquisa/" data-pt="Ver pesquisa, validação e limitações">See research, validation and limitations</a> · <a href="../publicacoes/engenharia-da-orquestra/" data-pt="Artigo: engenharia da Orquestra (em revisão)">Article: Orquestra engineering (under review)</a></p>
+ <p style="margin-top:16px"><a href="../pesquisa/" data-pt="Ver pesquisa, validação e limitações">See research, validation and limitations</a> · <a href="../artigos/engenharia-da-orquestra/" data-pt="Artigo: engenharia da Orquestra (em revisão)">Article: Orquestra engineering (under review)</a></p>
  <div class="warn" style="margin-top:20px">{T("<b>Scope of this description.</b> This page is a public description. It does not list hosts, addresses, credentials or internal tools, and Orquestra is not offered as an open access platform. What clients receive are the deliverables described on the services page.", "<b>Alcance desta descrição.</b> Esta página é uma descrição pública. Não lista servidores, endereços, credenciais nem ferramentas internas, e a Orquestra não é oferecida como plataforma de acesso aberto. O que os clientes recebem são as entregas descritas na página de serviços.")}</div>
 </div></section>
 {cta_block(d, "See it working on an example.", "Veja funcionando em um exemplo.")}
@@ -615,7 +619,7 @@ def build_parcerias():
  <div class="sec-h">{T("Channels", "Canais", "span", "eyebrow")}{T("E-mail or WhatsApp.", "E-mail ou WhatsApp.", "h2", "", ' id="ca-h"')}</div>
  <div class="g2">
   <div class="card feat">{T("E-mail", "E-mail", "h3")}<p><a class="btn p" href="mailto:{EMAIL}" data-mail="gen" data-evt="contact_email">{EMAIL}</a></p></div>
-  <div class="card feat">{T("WhatsApp", "WhatsApp", "h3")}<p><a class="btn s" href="{WHATSAPP}" rel="noopener" data-evt="contact_whatsapp">WhatsApp</a></p>{P("WhatsApp is the company line used for first contact. Technical material is sent by e-mail.", "O WhatsApp é a linha da empresa para o primeiro contato. O material técnico segue por e-mail.")}</div>
+  <div class="card feat">{T("WhatsApp", "WhatsApp", "h3")}<p><a class="btn s" href="{WHATSAPP}" rel="noopener" data-evt="contact_whatsapp">WhatsApp</a></p>{P("WhatsApp is available for first contact. Technical material is sent by e-mail.", "O WhatsApp está disponível para o primeiro contato. O material técnico segue por e-mail.")}</div>
  </div>
  {P("Belém/PA, Brazil · CNPJ 67.046.121/0001-45.", "Belém/PA · CNPJ 67.046.121/0001-45.", "note-s")}
 </div></section>
@@ -683,7 +687,7 @@ def build_publicacoes():
     for i, art in enumerate(ARTICLES, 1):
         txt = load_article_text(art["slug"])
         status = stage("ok", "Published", "Publicado") if txt else stage("pre", "Content under review", "Conteúdo em revisão")
-        cards += f'''<a class="card pub" href="{art["slug"]}/" data-evt="pub_open"><span class="n">{i}</span>
+        cards += f'''<a class="card pub" href="../artigos/{art["slug"]}/" data-evt="pub_open"><span class="n">{i}</span>
    <div class="row">{T(art["topic_en"], art["topic_pt"], "span", "tag l")} {status}</div>
    {T(art["title_en"], art["title_pt"], "h3")}
    {P("Technical article, English with a Portuguese version.", "Artigo técnico, em inglês com versão em português.")}</a>'''
@@ -772,6 +776,28 @@ def build_article(art):
          title_en, trail_extra=trail, schema=schema, articles=True, noindex=not final, og_type="article")
 
 
+# ------------------------------------------------------------------ 404
+def build_404():
+    """Standalone 404 with root-absolute paths, so it works from any depth."""
+    def absolutize(h):
+        return re.sub(r'(href|src)="(?!https?:|mailto:|#|/)([^"]*)"',
+                      lambda m: f'{m.group(1)}="/{m.group(2).replace("./", "", 1) if m.group(2).startswith("./") else m.group(2)}"', h)
+    body = f'''
+<section class="ph"><div class="wrap">
+ {T("Page not found", "Página não encontrada", "span", "eyebrow")}
+ {T("This page does not exist or has moved.", "Esta página não existe ou foi movida.", "h1")}
+ {P("Use the menu, or go back to the home page or to the list of publications.", "Use o menu ou volte à página inicial ou à lista de publicações.", "lead")}
+ <p style="margin-top:22px"><a class="btn" href="/" data-pt="Página inicial">Home page</a> <a class="btn s" href="/publicacoes/" data-pt="Publicações">Publications</a></p>
+</div></section>'''
+    out = head(0, "404.html", "Page not found | ResonAnza", "Página não encontrada | ResonAnza",
+               "Page not found.", "Página não encontrada.", {"@context": "https://schema.org", "@type": "WebPage", "name": "Page not found"}, noindex=True)
+    out = out.replace('<link rel="canonical" href="https://resonanza.com.br/404.html/">\n', "")
+    out = re.sub(r'<link rel="alternate" hreflang[^>]*>\n', "", out)
+    out = absolutize(out)
+    out += "\n<body>\n" + absolutize(header(0, None)) + '\n<main id="main">' + absolutize(body) + "</main>\n" + absolutize(footer(0)) + '\n<script src="/assets/site.js" defer></script>\n</body>\n</html>\n'
+    open(os.path.join(ROOT, "404.html"), "w", encoding="utf-8").write(out)
+
+
 # ------------------------------------------------------------------ home header/footer refresh
 def refresh_home():
     p = os.path.join(ROOT, "index.html")
@@ -787,6 +813,7 @@ if __name__ == "__main__":
     build_servicos(); build_pesquisa(); build_orquestra(); build_casos(); build_parcerias(); build_publicacoes()
     for art in ARTICLES:
         build_article(art)
+    build_404()
     if "--no-home" not in sys.argv:
         refresh_home()
     print("ok")

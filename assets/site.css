@@ -224,3 +224,20 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-betw
 .fix{margin-top:16px;font-size:14px;color:var(--mut)}.fix b{color:var(--ink);font-weight:600}
 .mapa{background:#04140f}.wat-l{display:flex;justify-content:space-between;align-items:baseline;font-weight:500;margin-bottom:4px}.wat-l b{font:400 32px/1 var(--serif)}
 .l-only-pt{display:none}:root[data-lang=pt] .l-only-pt{display:block}:root[data-lang=pt] .l-only-en{display:none}
+
+/* additions 2026-12-16 */
+.laudo{margin:0 0 22px}.laudo img{width:100%;height:auto;max-width:430px;margin:10px 0 0;border-radius:8px;border:1px solid var(--line2);background:#fff}
+.wat-l{flex-wrap:wrap;gap:4px 12px}
+.note-s{margin-top:14px;font-size:14px;color:var(--mut)}
+.cmp{padding:clamp(18px,2.4vw,28px);margin-top:20px}
+.cmp table{width:100%;border-collapse:collapse;margin:12px 0}
+.cmp th,.cmp td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);font-size:15px;vertical-align:top}
+.cmp th{font:500 12px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--dim)}
+.cmp td:last-child{font-family:var(--mono);font-size:14px;white-space:nowrap}
+.laptop a{color:var(--agua)}
+.laudos{margin-top:20px;padding:clamp(18px,2.4vw,28px)}
+.laudos-g{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,3vw,44px);margin-top:14px}
+.laudos .laudo{margin:0}
+@media (max-width:800px){.laudos-g{grid-template-columns:1fr}}
+.laudos .note,.laudos figcaption{font-size:14px;color:var(--mut);margin-top:10px}
+.laudos>.note{margin-top:18px}

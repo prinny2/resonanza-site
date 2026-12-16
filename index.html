@@ -1,32 +1,35 @@
 <!doctype html>
-<html lang="en" data-pt-title="ResonAnza · Mapas da água subterrânea perto de campos de petróleo, com dado público" data-pt-desc="A ResonAnza é uma plataforma de geociência com IA que transforma décadas de registros públicos de exploração de petróleo em mapas da água subterrânea perto de campos em terra, com incerteza explícita e a origem de cada número.">
+<html lang="en" data-pt-title="ResonAnza · Inteligência geocientífica aplicada à água, à energia e à integridade de poços" data-pt-desc="A ResonAnza é uma empresa brasileira de inteligência geocientífica aplicada. Transforma registros públicos de poços em informação técnica rastreável sobre água subterrânea, campos de petróleo em terra e integridade de poços, com incerteza explícita e a origem de cada número.">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>ResonAnza · Groundwater maps near onshore oil fields, from public records</title>
-<meta name="description" content="ResonAnza is an AI geoscience platform that turns decades of public oil-exploration records into maps of groundwater near onshore oil fields, with explicit uncertainty and the origin of every number.">
+<title>ResonAnza · Applied geoscience intelligence for water, energy and well integrity</title>
+<meta name="description" content="ResonAnza is a Brazilian company of applied geoscience intelligence. It turns public well records into traceable technical information on groundwater, onshore oil fields and well integrity, with explicit uncertainty and the origin of every number.">
 <meta name="theme-color" content="#04140f">
 <meta name="color-scheme" content="dark light">
 <link rel="icon" type="image/png" href="favicon.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="canonical" href="https://resonanza.com.br/">
+<link rel="alternate" hreflang="en" href="https://resonanza.com.br/">
+<link rel="alternate" hreflang="pt-BR" href="https://resonanza.com.br/?lang=pt">
+<link rel="alternate" hreflang="x-default" href="https://resonanza.com.br/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://resonanza.com.br/">
 <meta property="og:site_name" content="ResonAnza">
-<meta property="og:title" content="ResonAnza · Groundwater maps near onshore oil fields">
-<meta property="og:description" content="Decades of public oil-well records, read by AI and turned into groundwater maps with explicit uncertainty. First result: a 1-km map of the Açu aquifer, Potiguar Basin.">
-<meta property="og:image" content="https://resonanza.com.br/og.jpg?v=2026-12">
+<meta property="og:title" content="ResonAnza · Applied geoscience intelligence for water, energy and well integrity">
+<meta property="og:description" content="Public well records turned into traceable technical information: where to look first, what the documents say and how sure we can be.">
+<meta property="og:image" content="https://resonanza.com.br/og.jpg?v=2026-12-16">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Map of the Açu aquifer in the onshore Potiguar Basin: depth to top, thickness and uncertainty">
+<meta property="og:image:alt" content="ResonAnza: applied geoscience intelligence for water, energy and well integrity, with the Açu aquifer maps">
 <meta property="og:locale" content="en_US">
 <meta property="og:locale:alternate" content="pt_BR">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="ResonAnza · Groundwater maps near onshore oil fields">
-<meta name="twitter:description" content="Decades of public oil-well records, read by AI and turned into groundwater maps with explicit uncertainty.">
-<meta name="twitter:image" content="https://resonanza.com.br/og.jpg?v=2026-12">
+<meta name="twitter:title" content="ResonAnza · Applied geoscience intelligence for water, energy and well integrity">
+<meta name="twitter:description" content="Public well records turned into traceable technical information, with explicit uncertainty.">
+<meta name="twitter:image" content="https://resonanza.com.br/og.jpg?v=2026-12-16">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Organization","name":"ResonAnza","url":"https://resonanza.com.br/","logo":"https://resonanza.com.br/logo.png","email":"contato@resonanza.com.br","taxID":"67.046.121/0001-45","description":"AI geoscience platform that turns decades of public oil-exploration records into maps of groundwater near onshore oil fields, with explicit uncertainty.","address":{"@type":"PostalAddress","addressLocality":"Belém","addressRegion":"PA","addressCountry":"BR"},"contactPoint":{"@type":"ContactPoint","contactType":"sales","email":"contato@resonanza.com.br","telephone":"+55-91-99287-5776","availableLanguage":["en","pt-BR"]}}
+{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://resonanza.com.br/#org","name":"ResonAnza","url":"https://resonanza.com.br/","logo":"https://resonanza.com.br/logo.png","email":"contato@resonanza.com.br","taxID":"67.046.121/0001-45","description":"Brazilian company of applied geoscience intelligence for water, energy and well integrity, built on public well records.","knowsAbout":["Hydrogeology","Historical hydrochemistry","Onshore oil fields","Well integrity","Geothermal gradients"],"address":{"@type":"PostalAddress","addressLocality":"Belém","addressRegion":"PA","addressCountry":"BR"},"contactPoint":{"@type":"ContactPoint","contactType":"sales","email":"contato@resonanza.com.br","availableLanguage":["en","pt-BR"]}},{"@type":"WebSite","@id":"https://resonanza.com.br/#site","url":"https://resonanza.com.br/","name":"ResonAnza","inLanguage":["en","pt-BR"],"publisher":{"@id":"https://resonanza.com.br/#org"}}]}
 </script>
 <script>
 // Theme and language before first paint (no flash).
@@ -45,22 +48,15 @@ var l=localStorage.getItem('rz-lang')||(/[?&]lang=pt/.test(location.search)?'pt'
 
 <header class="top">
  <div class="wrap">
-  <a class="brand" href="#top" aria-label="ResonAnza, home"><img src="favicon.png" srcset="favicon.png 1x, logo.png 4x" alt="" width="32" height="32">Reson<span>Anza</span></a>
-  <nav class="nav" aria-label="Sections" data-pt-aria="Seções">
-   <a href="#questions" data-pt="Perguntas">Questions</a>
-   <a href="#how" data-pt="Como funciona">How it works</a>
-   <a href="#result" data-pt="Resultado">Result</a>
-   <a href="#near" data-pt="Mapa">Map</a>
-   <a href="#water" data-pt="Química">Chemistry</a>
-   <a href="#honesty" data-pt="Honestidade">Honesty</a>
-   <a href="#contact" data-pt="Contato">Contact</a>
-  </nav>
+  <a class="brand" href="./" aria-label="ResonAnza, home" data-pt-aria="ResonAnza, início"><img src="favicon.png" srcset="favicon.png 1x, logo.png 4x" alt="" width="32" height="32">Reson<span>Anza</span></a>
+  <nav class="nav" aria-label="Sections" data-pt-aria="Seções"><a href="index.html#frentes" data-pt="Frentes">Areas of work</a><a href="servicos/" data-pt="Serviços">Services</a><a href="pesquisa/" data-pt="Pesquisa">Research</a><a href="orquestra/" data-pt="Orquestra">Orquestra</a><a href="casos/" data-pt="Casos">Cases</a><a href="publicacoes/" data-pt="Publicações">Publications</a><a href="parcerias/" data-pt="Contato">Contact</a></nav>
   <div class="tools">
    <button class="btn-i" id="lang" type="button" aria-label="Ver em português" data-pt-aria="View in English"><span class="l-en">EN</span><span aria-hidden="true">·</span><span class="l-pt">PT</span></button>
    <button class="btn-i" id="theme" type="button" aria-label="Switch light or dark theme" data-pt-aria="Alternar tema claro ou escuro">
     <svg class="ic-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
     <svg class="ic-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
    </button>
+   <details class="menu" id="menu"><summary class="btn-i" aria-label="Menu" data-pt-aria="Menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></summary><nav class="menu-p" aria-label="Sections" data-pt-aria="Seções"><a href="index.html#frentes" data-pt="Frentes">Areas of work</a><a href="servicos/" data-pt="Serviços">Services</a><a href="pesquisa/" data-pt="Pesquisa">Research</a><a href="orquestra/" data-pt="Orquestra">Orquestra</a><a href="casos/" data-pt="Casos">Cases</a><a href="publicacoes/" data-pt="Publicações">Publications</a><a href="parcerias/" data-pt="Contato">Contact</a></nav></details>
   </div>
  </div>
 </header>
@@ -72,18 +68,20 @@ var l=localStorage.getItem('rz-lang')||(/[?&]lang=pt/.test(location.search)?'pt'
  <div class="wrap">
   <div class="hero-grid">
    <div>
-    <span class="eyebrow" data-pt="Geociência com IA · dado público">AI geoscience · public records</span>
-    <h1 data-pt="Mapas da <em>água subterrânea</em> perto de campos de petróleo em terra, feitos com décadas de registros públicos.">Maps of <em>groundwater</em> near onshore oil fields, built from decades of public records.</h1>
-    <p class="lead" data-pt="A ResonAnza lê os arquivos antigos de poços de petróleo que o Brasil já tornou públicos e os transforma em mapas do subsolo, com a incerteza declarada e a origem de cada número.">ResonAnza reads the old oil-well files Brazil has already made public and turns them into maps of the subsurface, with explicit uncertainty and the origin of every number.</p>
+    <span class="eyebrow" data-pt="Inteligência geocientífica aplicada · Brasil">Applied geoscience intelligence · Brazil</span>
+    <h1 data-pt="Inteligência geocientífica aplicada à <em>água</em>, à energia e à integridade de poços.">Applied geoscience intelligence for <em>water</em>, energy and well integrity.</h1>
+    <p class="lead" data-pt="A ResonAnza é uma empresa brasileira que transforma registros públicos de poços em informação técnica rastreável: onde olhar primeiro, o que os documentos dizem e com que segurança é possível afirmar.">ResonAnza is a Brazilian company that turns public well records into traceable technical information: where to look first, what the documents say, and how sure we can be.</p>
     <div class="cta">
-     <a class="btn p" href="#result" data-pt="Ver o resultado do Açu">See the Açu result</a>
-     <a class="btn s" href="#how" data-pt="Como funciona">How it works</a>
+     <a class="btn p" href="mailto:contato@resonanza.com.br" data-mail="demo" data-evt="cta_demo" data-pt="Solicitar demonstração">Request a demonstration</a>
+     <a class="btn s" href="servicos/" data-pt="Ver serviços e entregas">See services and deliverables</a>
+     <a class="btn s" href="#frentes" data-pt="Ver a evidência">See the evidence</a>
     </div>
+    <p style="margin-top:18px"><span class="refdate"><span data-pt="Data de referência">Reference date</span> <b data-pt="16/12/2026">16 Dec 2026</b></span></p>
    </div>
    <div class="stats">
-    <div class="stat card"><b>451</b><span data-pt="poços de petróleo com o topo do Açu lido nos arquivos antigos">oil wells with the Açu top read from their old files</span><span class="tag l" data-pt="Lido do documento">Read from document</span></div>
-    <div class="stat card"><b>1 km</b><span data-pt="grade com profundidade do topo, espessura e incerteza explícita">grid with depth to top, thickness and explicit uncertainty</span><span class="tag i" data-pt="Inferido">Inferred</span></div>
-    <div class="stat card"><b>24 m</b><span data-pt="erro mediano no topo, em teste cego com blocos espaciais de 15 km">median error on the top, blind test with 15-km spatial blocks</span><span class="tag c" data-pt="Calculado">Calculated</span></div>
+    <div class="stat card"><b data-pt="52.752">52,752</b><span data-pt="pastas públicas de poços da ANP processadas por OCR">public ANP well folders processed by OCR</span><span class="tag l" data-pt="Lido do documento">Read from document</span></div>
+    <div class="stat card"><b data-pt="1.303">1,303</b><span data-pt="poços de petróleo a até 1 km de poço de água doce: teto de triagem, não prova de contaminação">oil wells within 1 km of a fresh-water well: a screening ceiling, not proof of contamination</span><span class="tag c" data-pt="Calculado">Calculated</span></div>
+    <div class="stat card"><b>24 m</b><span data-pt="erro mediano do topo do Açu, em teste cego com blocos espaciais de 15 km">median error of the Açu top, blind test with 15-km spatial blocks</span><span class="tag c" data-pt="Calculado">Calculated</span></div>
    </div>
   </div>
 
@@ -96,6 +94,61 @@ var l=localStorage.getItem('rz-lang')||(/[?&]lang=pt/.test(location.search)?'pt'
    </picture>
    <figcaption class="figcap"><span data-pt="Aquífero Açu, Bacia Potiguar em terra. Topos">Açu aquifer, onshore Potiguar Basin. Tops</span> <span class="tag l" data-pt="Lido do documento">Read from document</span> <span data-pt="em 451 poços; grade de 1 km">at 451 wells; 1-km grid</span> <span class="tag i" data-pt="Inferido">Inferred</span> <span data-pt="· Base e espessura: preliminares.">· Base and thickness: preliminary.</span></figcaption>
   </figure>
+ </div>
+</section>
+
+<!-- WHAT WE DO -->
+<section id="o-que-fazemos" aria-labelledby="wd-h">
+ <div class="wrap">
+  <div class="sec-h">
+   <span class="eyebrow" data-pt="O que fazemos">What we do</span>
+   <h2 data-pt="O que fazemos, para quem, quais problemas e quais entregas." id="wd-h">What we do, for whom, which problems, which deliverables.</h2>
+   <p class="lead" data-pt="A ResonAnza lê décadas de registros públicos de poços de petróleo e os cruza com dados públicos de poços de água. O resultado é informação técnica que mantém a fonte e a incerteza.">ResonAnza reads decades of public oil-well records and cross-checks them with public water-well data. The result is technical information that keeps its source and its uncertainty.</p>
+  </div>
+  <div class="what">
+   <div class="card"><h3 data-pt="O que fazemos">What we do</h3><ul>
+    <li data-pt="Lemos documentos escaneados (OCR) e extraímos valores com arquivo e página de origem.">We read scanned documents (OCR) and extract values with their source file and page.</li>
+    <li data-pt="Cruzamos bases públicas de petróleo e de água.">We cross-check public oil and water databases.</li>
+    <li data-pt="Modelamos com incerteza declarada e teste cego.">We model with stated uncertainty and blind testing.</li></ul></div>
+   <div class="card"><h3 data-pt="Para quem">For whom</h3><ul>
+    <li data-pt="Operadoras de campos em terra.">Onshore field operators.</li>
+    <li data-pt="Gestores de água e saneamento.">Water and sanitation managers.</li>
+    <li data-pt="Reguladores e órgãos ambientais.">Regulators and environmental agencies.</li>
+    <li data-pt="Consultorias, investidores e seguradoras.">Consultancies, investors and insurers.</li>
+    <li data-pt="Universidades e institutos de pesquisa.">Universities and research institutes.</li></ul></div>
+   <div class="card"><h3 data-pt="Problemas que resolvemos">Problems we address</h3><ul>
+    <li data-pt="Quais poços verificar primeiro perto de água doce.">Which wells to check first near fresh water.</li>
+    <li data-pt="Onde está o aquífero e a que profundidade.">Where the aquifer is and how deep.</li>
+    <li data-pt="O que o arquivo documenta sobre revestimento e cimento.">What the file documents about casing and cement.</li>
+    <li data-pt="Que análises históricas de água existem e quão confiáveis são.">Which historical water analyses exist and how reliable they are.</li></ul></div>
+   <div class="card"><h3 data-pt="Entregas">Deliverables</h3><ul>
+    <li data-pt="Relatório de triagem de campo e mapa de proximidade.">Field screening report and proximity map.</li>
+    <li data-pt="Ficha por poço com rastreabilidade à página original.">Well sheet traceable to the original page.</li>
+    <li data-pt="Nota técnica hidrogeológica preliminar.">Preliminary hydrogeological technical note.</li>
+    <li data-pt="Laudo hidroquímico histórico por campo.">Historical hydrochemistry report by field.</li>
+    <li data-pt="Modelo do topo do Açu com incerteza.">Açu top model with uncertainty.</li></ul>
+    <p><a href="servicos/" data-evt="nav_servicos" data-pt="Ver todas as entregas e o piloto">See all deliverables and the pilot</a></p></div>
+  </div>
+ </div>
+</section>
+
+<!-- AREAS OF WORK, BY MATURITY -->
+<section class="alt" id="frentes" aria-labelledby="fr-h">
+ <div class="wrap">
+  <div class="sec-h">
+   <span class="eyebrow" data-pt="Frentes de trabalho">Areas of work</span>
+   <h2 data-pt="Ordenadas pela maturidade científica e comercial." id="fr-h">Ordered by scientific and commercial maturity.</h2>
+   <p class="lead" data-pt="O selo de estágio diz até onde cada linha foi testada. Pesquisa preliminar nunca é apresentada como produto validado.">The stage label says how far each line has been tested. Preliminary research is never presented as a validated product.</p>
+  </div>
+  <div class="front">
+   <a class="card" href="#near" data-evt="front_triagem"><span class="n" data-pt="1.303">1,303</span><h3 data-pt="Inteligência industrial e triagem de campos maduros">Industrial intelligence and screening of mature fields</h3><span class="stage ok" data-pt="Demonstração operacional">Operational demonstration</span><p data-pt="Poços de petróleo a até 1 km de poço de água doce cadastrado, ordenados para verificação. Um teto de triagem.">Oil wells within 1 km of a registered fresh-water well, ordered for verification. A screening ceiling.</p></a>
+   <a class="card" href="#result" data-evt="front_acu"><span class="n">24 m</span><h3 data-pt="Hidrogeologia e segurança hídrica: a Formação Açu">Hydrogeology and water security: the Açu Formation</h3><span class="stage val" data-pt="Topo validado às cegas; base preliminar">Top validated blind; base preliminary</span><p data-pt="Modelo de 1 km da profundidade do topo do aquífero, com incerteza calibrada.">A 1-km model of the depth to the aquifer top, with calibrated uncertainty.</p></a>
+   <a class="card" href="#water" data-evt="front_quimica"><span class="n" data-pt="7.000">7,000</span><h3 data-pt="Hidroquímica histórica">Historical hydrochemistry</h3><span class="stage pre" data-pt="Extraído, em revisão">Extracted, under review</span><p data-pt="Análises de água lidas nas pastas de poço, cada uma com arquivo e página. 114 candidatos aguardam revisão geológica.">Water analyses read from well folders, each with file and page. 114 candidates await geological review.</p></a>
+   <a class="card" href="#heat" data-evt="front_geotermia"><span class="n" data-pt="25,6–28,9">25.6–28.9</span><h3 data-pt="Gradientes geotérmicos">Geothermal gradients</h3><span class="stage pre" data-pt="Preliminar">Preliminary</span><p data-pt="°C/km por bacia, a partir de 2.910 poços após o controle de qualidade. Modesto e mostrado como tal.">°C/km by basin, from 2,910 wells after quality control. Modest and shown as such.</p></a>
+   <a class="card" href="orquestra/" data-evt="front_orquestra"><span class="n">Orquestra</span><h3 data-pt="Orquestra e infraestrutura própria">Orquestra and own infrastructure</h3><span class="stage ok" data-pt="Em uso">In use</span><p data-pt="O sistema que coleta, lê, confere e modela os registros públicos. Apenas descrição pública.">The system that collects, reads, checks and models the public records. Public description only.</p></a>
+   <a class="card" href="pesquisa/" data-evt="front_pesquisa"><span class="n" data-pt="Limites">Limits</span><h3 data-pt="Pesquisa, validação e limitações">Research, validation and limitations</h3><span class="stage res" data-pt="Registro público">Public record</span><p data-pt="O que foi validado, o que é preliminar, o que foi testado e não se sustentou, e o registro de correções.">What was validated, what is preliminary, what was tested and not supported, and the corrections log.</p></a>
+  </div>
+  <p class="legend-st"><a href="casos/" data-pt="Ver casos demonstrativos">See demonstration cases</a> · <a href="publicacoes/" data-pt="Ver publicações técnicas">See technical publications</a></p>
  </div>
 </section>
 
@@ -450,7 +503,7 @@ var l=localStorage.getItem('rz-lang')||(/[?&]lang=pt/.test(location.search)?'pt'
     </ul>
    </div>
   </div>
-  <div class="neg card"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h12l4 4v12H4z"/><path d="M8 12h8M8 16h5"/></svg><span data-pt="<b>Hipóteses testadas e não sustentadas ficam no registro.</b> A página de pesquisa lista o que foi testado, o resultado e a decisão tomada. O registro de correções também é público."><b>Hypotheses that were tested and not supported stay on record.</b> The research page lists what was tested, the result and the decision taken. The corrections log is also public.</span></div></div>
+  <div class="neg card"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h12l4 4v12H4z"/><path d="M8 12h8M8 16h5"/></svg><span data-pt="<b>Hipóteses testadas e não sustentadas ficam no registro.</b> A página de pesquisa lista o que foi testado, o resultado e a decisão tomada. O registro de correções também é público. <a href=&quot;pesquisa/&quot;>Ver pesquisa e limitações</a>."><b>Hypotheses that were tested and not supported stay on record.</b> The research page lists what was tested, the result and the decision taken. The corrections log is also public. <a href="pesquisa/">See research and limitations</a></span></div></div>
  </div>
 </section>
 
@@ -477,6 +530,7 @@ var l=localStorage.getItem('rz-lang')||(/[?&]lang=pt/.test(location.search)?'pt'
   <div class="sec-h">
    <span class="eyebrow" data-pt="Quem usa">Who uses it</span>
    <h2 id="use-h" data-pt="Para quem decide antes de furar, abandonar ou licenciar.">For whoever decides before drilling, plugging or licensing.</h2>
+   <p class="lead"><a href="servicos/#aplicacoes" data-pt="Ver aplicações e entregas">See applications and deliverables</a></p>
   </div>
   <div class="use">
    <div class="card"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2v20M8 6h8M7 10h10M6 22l6-12 6 12"/></svg><h3 data-pt="Operadoras em terra">Onshore operators</h3><p data-pt="Quais poços olhar primeiro antes do abandono, com o que o arquivo já diz.">Which wells to check first before plugging, with what the file already says.</p></div>
@@ -488,27 +542,32 @@ var l=localStorage.getItem('rz-lang')||(/[?&]lang=pt/.test(location.search)?'pt'
 </section>
 
 <!-- CONTACT -->
-<section id="contact" aria-labelledby="ct-h" style="padding-top:0">
- <div class="wrap">
-  <div class="contact card">
-   <div>
-    <h2 id="ct-h" data-pt="Peça a lista do seu campo.">Ask for the list for your field.</h2>
-    <p class="lead" style="margin-top:12px" data-pt="Uma página, sem custo: quais poços da sua área ficam perto de água doce e em que ordem conferir. Respondemos em até um dia útil.">One page, free of charge: which wells in your area sit near fresh water, and in what order to check them. We reply within one business day.</p>
-   </div>
-   <div class="cta">
-    <a class="btn p" href="mailto:contato@resonanza.com.br?subject=ResonAnza">contato@resonanza.com.br</a>
-    <a class="btn s" href="https://wa.me/5591992875776" rel="noopener" data-pt="WhatsApp">WhatsApp</a>
-   </div>
-  </div>
- </div>
-</section>
+<section id="contato" aria-labelledby="ct-h" style="padding-top:0"><div class="wrap"><div class="cta-band card">
+   <h2 data-pt="Escolha como começar." id="ct-h">Choose how to start.</h2>
+   <p class="lead" data-pt="Uma demonstração com exemplos concluídos, uma avaliação técnica do seu campo, uma proposta comercial para um piloto de um campo ou uma parceria científica." style="margin-top:10px">A demonstration with worked examples, a technical assessment of your field, a commercial proposal for a one-field pilot, or a scientific partnership.</p>
+   <div class="cta4"><div class="card"><p data-pt="Uma apresentação guiada de um exemplo concluído, com os mapas e as páginas de origem.">A guided walk through a worked example, with the maps and the source pages.</p><a class="btn p" href="mailto:contato@resonanza.com.br" data-mail="demo" data-evt="cta_demo" data-pt="Solicitar demonstração">Request a demonstration</a></div><div class="card"><p data-pt="Uma conversa técnica curta sobre o que o registro público pode e não pode dizer sobre o seu campo.">A short technical conversation on what the public record can and cannot say about your field.</p><a class="btn s" href="mailto:contato@resonanza.com.br" data-mail="tech" data-evt="cta_avaliacao" data-pt="Solicitar avaliação técnica">Request a technical assessment</a></div><div class="card"><p data-pt="Escopo, entregas e critérios de aceitação para um piloto em um campo.">Scope, deliverables and acceptance criteria for a pilot on one field.</p><a class="btn s" href="mailto:contato@resonanza.com.br" data-mail="prop" data-evt="cta_proposta" data-pt="Solicitar proposta comercial">Request a commercial proposal</a></div><div class="card"><p data-pt="Validação independente, dados compartilhados e submissões conjuntas com instituições de pesquisa.">Independent validation, shared data and joint submissions with research institutions.</p><a class="btn s" href="mailto:contato@resonanza.com.br" data-mail="sci" data-evt="cta_parceria" data-pt="Propor parceria científica">Propose a scientific partnership</a></div></div>
+   <p class="fix" data-pt="Cada botão abre uma mensagem de e-mail para contato@resonanza.com.br com um modelo neutro. Não há formulário e o site não guarda nada. Preços e propostas são tratados em conversa privada.">Each button opens an e-mail to contato@resonanza.com.br with a neutral template. No form is used and nothing is stored by this site. Prices and proposals are discussed in private.</p>
+  </div></div></section>
 
 </main>
 
 <footer>
  <div class="wrap">
-  <span>© 2026 ResonAnza · Belém/PA, Brazil · CNPJ 67.046.121/0001-45</span>
-  <span data-pt="Dados públicos: ANP e SIAGAS (Serviço Geológico do Brasil).">Public data: ANP and SIAGAS (Geological Survey of Brazil).</span>
+  <div class="foot-g">
+   <div>
+    <strong>ResonAnza</strong>
+    <p data-pt="Inteligência geocientífica aplicada à água, à energia e à integridade de poços. Empresa brasileira.">Applied geoscience intelligence for water, energy and well integrity. Brazilian company.</p>
+    <p data-pt="Os números trazem data de referência: 16/12/2026 (registros da Orquestra).">Figures carry a reference date: 16 Dec 2026 (Orquestra records).</p>
+   </div>
+   <div><h2 data-pt="Navegação">Navigation</h2><ul><li><a href="index.html#frentes" data-pt="Frentes">Areas of work</a></li><li><a href="servicos/" data-pt="Serviços">Services</a></li><li><a href="pesquisa/" data-pt="Pesquisa">Research</a></li><li><a href="orquestra/" data-pt="Orquestra">Orquestra</a></li><li><a href="casos/" data-pt="Casos">Cases</a></li><li><a href="publicacoes/" data-pt="Publicações">Publications</a></li><li><a href="parcerias/" data-pt="Contato">Contact</a></li></ul></div>
+   <div><h2 data-pt="Contato e dados">Contact and data</h2><ul>
+    <li><a href="mailto:contato@resonanza.com.br" data-evt="contact_email" data-mail="gen">contato@resonanza.com.br</a></li>
+    <li><a href="https://wa.me/5591992875776" rel="noopener" data-evt="contact_whatsapp">WhatsApp</a></li>
+    <li><span data-pt="Dados públicos: ANP e SIAGAS (Serviço Geológico do Brasil).">Public data: ANP and SIAGAS (Geological Survey of Brazil).</span></li>
+    <li><span data-pt="Este site não usa cookies e não coleta dados pessoais.">This site sets no cookies and collects no personal data.</span></li>
+   </ul></div>
+  </div>
+  <div class="foot-b"><span>© 2026 ResonAnza · Belém/PA, Brazil · CNPJ 67.046.121/0001-45</span><span><span data-pt="Pesquisa preliminar é identificada como tal em todo o site.">Preliminary research is labelled as such throughout.</span></span></div>
  </div>
 </footer>
 

@@ -686,22 +686,23 @@ def build_publicacoes():
     cards = ""
     for i, art in enumerate(ARTICLES, 1):
         txt = load_article_text(art["slug"])
-        status = stage("ok", "Published", "Publicado") if txt else stage("pre", "Content under review", "Conteúdo em revisão")
+        status = stage("ok", "Final text", "Texto final") if txt else stage("pre", "Content under review", "Conteúdo em revisão")
         cards += f'''<a class="card pub" href="../artigos/{art["slug"]}/" data-evt="pub_open"><span class="n">{i}</span>
    <div class="row">{T(art["topic_en"], art["topic_pt"], "span", "tag l")} {status}</div>
    {T(art["title_en"], art["title_pt"], "h3")}
    {P("Technical article, English with a Portuguese version.", "Artigo técnico, em inglês com versão em português.")}</a>'''
+    pending = "" if all(load_article_text(x["slug"]) for x in ARTICLES) else '''<div class="notice" style="margin-top:22px"><span>''' + T("<b>Content under review.</b> Pages marked as such exist so that each article has a stable address. The text is published here only when it is final.", "<b>Conteúdo em revisão.</b> As páginas assim marcadas existem para que cada artigo tenha um endereço estável. O texto só é publicado aqui quando estiver final.") + "</span></div>"
     body = f'''
 <section class="ph"><div class="wrap">
  {crumbs(d, [("Publications", "Publicações", None)])}
  {T("Technical publications", "Publicações técnicas", "span", "eyebrow", ' style="margin-top:18px"')}
  {T("Articles with a permanent address.", "Artigos com endereço permanente.", "h1")}
- {P("Each article has its own link to cite and share. Articles are written in English with a Portuguese version, and state their data, method and limitations. Titles and status below are provisional until the final texts are published.", "Cada artigo tem seu próprio link para citar e compartilhar. Os artigos são escritos em inglês, com versão em português, e informam dados, método e limitações. Os títulos e a situação abaixo são provisórios até a publicação dos textos finais.", "lead")}
+ {P("Each article has its own link to cite and share. Articles are written in English with a Portuguese version, and state their data, method and limitations. Titles reflect the subject of each article.", "Cada artigo tem seu próprio link para citar e compartilhar. Os artigos são escritos em inglês, com versão em português, e informam dados, método e limitações. Os títulos refletem o assunto de cada artigo.", "lead")}
 </div></section>
 <section class="alt" id="lista" aria-labelledby="li-h"><div class="wrap">
  <div class="sec-h">{T("Library", "Biblioteca", "span", "eyebrow")}{T("Five articles.", "Cinco artigos.", "h2", "", ' id="li-h"')}</div>
  <div class="pubs">{cards}</div>
- <div class="notice" style="margin-top:22px"><span>{T("<b>Content under review.</b> The pages exist so that each article has a stable address. The text is published here only when it is final.", "<b>Conteúdo em revisão.</b> As páginas existem para que cada artigo tenha um endereço estável. O texto só é publicado aqui quando estiver final.")}</span></div>
+ {pending}
 </div></section>
 {cta_block(d, "Discuss an article or propose a review.", "Discuta um artigo ou proponha uma revisão.")}
 '''
@@ -743,9 +744,19 @@ def build_article(art):
         ],
     }
     if final:
+        sl = os.path.join(ROOT, "assets", "artigos", slug)
+        gallery = ""
+        if os.path.isdir(sl):
+            imgs = "".join(
+                f'<img src="../../assets/artigos/{slug}/en-{k}.webp" data-pt-src="../../assets/artigos/{slug}/pt-{k}.webp" width="720" height="900" loading="lazy" decoding="async" '
+                f'alt="Carousel slide {k} of 6: {a(title_en)}" data-pt-alt="Slide {k} de 6 do carrossel: {a(title_pt)}">'
+                for k in range(1, 7))
+            gallery = (f'<div class="wrap" style="padding:0;margin-top:34px">{T("Summary in six slides", "Resumo em seis slides", "h2")}'
+                       f'{P("The same content as the LinkedIn carousel. Each slide carries its own source and reference date.", "O mesmo conteúdo do carrossel do LinkedIn. Cada slide traz a própria fonte e a data de referência.", "note-s")}'
+                       f'<div class="slides">{imgs}</div></div>')
         inner = (f'<div class="article">'
                  f'{T(txt["abstract_en"], txt["abstract_pt"], "p", "lead")}'
-                 f'{T(txt["body_en"], txt["body_pt"], "div")}</div>')
+                 f'{T(txt["body_en"], txt["body_pt"], "div")}</div>' + gallery)
     else:
         inner = f'''<div class="notice" role="note"><span>{T("<b>Content under review.</b> The final text of this article is being reviewed and has not been published. This page reserves its permanent address. Nothing on it is a result.", "<b>Conteúdo em revisão.</b> O texto final deste artigo está em revisão e ainda não foi publicado. Esta página reserva o endereço permanente. Nada nela é resultado.")}</span></div>
  <div class="article">
@@ -760,7 +771,7 @@ def build_article(art):
  {crumbs(d, [("Publications", "Publicações", "publicacoes/"), (title_en, title_pt, None)])}
  {T("Technical article", "Artigo técnico", "span", "eyebrow", ' style="margin-top:18px"')}
  {T(title_en, title_pt, "h1")}
- <div class="meta">{T("ResonAnza", "ResonAnza")}<span>{T("English, with a Portuguese version", "Inglês, com versão em português")}</span><span>{T("Reference date", "Data de referência")}: <b data-pt="{REF_PT}">{REF_EN}</b></span>{stage("ok", "Published", "Publicado") if final else stage("pre", "Content under review", "Conteúdo em revisão")}</div>
+ <div class="meta">{T("ResonAnza", "ResonAnza")}<span>{T("English, with a Portuguese version", "Inglês, com versão em português")}</span><span>{T("Reference date", "Data de referência")}: <b data-pt="{REF_PT}">{REF_EN}</b></span>{stage("ok", "Final text", "Texto final") if final else stage("pre", "Content under review", "Conteúdo em revisão")}</div>
  {share}
 </div></section>
 <section class="alt" aria-label="Article" data-pt-aria="Artigo"><div class="wrap">

@@ -93,7 +93,7 @@ def footer(depth):
     <li><a href="mailto:{EMAIL}" data-evt="contact_email" data-mail="gen">{EMAIL}</a></li>
     <li><a href="{WHATSAPP}" rel="noopener" data-evt="contact_whatsapp">WhatsApp</a></li>
     <li>{T("Public data: ANP and SIAGAS (Geological Survey of Brazil).", "Dados públicos: ANP e SIAGAS (Serviço Geológico do Brasil).")}</li>
-    <li>{T("This site sets no cookies and collects no personal data.", "Este site não usa cookies e não coleta dados pessoais.")}</li>
+    <li>{T("This site sets no cookies and stores no personal data. Typefaces load from Google Fonts.", "Este site não usa cookies e não guarda dados pessoais. As fontes tipográficas são carregadas do Google Fonts.")}</li>
    </ul></div>
   </div>
   <div class="foot-b"><span>© 2026 ResonAnza · Belém/PA, Brazil · CNPJ 67.046.121/0001-45</span><span>{T("Preliminary research is labelled as such throughout.", "Pesquisa preliminar é identificada como tal em todo o site.")}</span></div>

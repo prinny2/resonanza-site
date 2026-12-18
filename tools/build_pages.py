@@ -275,14 +275,14 @@ def build_servicos():
    {P("Limit: a missing record is a documentation gap, not proof that the barrier is absent.", "Limite: registro ausente é lacuna de documentação, não prova de que a barreira não existe.")}</article>
   <article class="card feat"><span class="k" data-pt="Texto técnico">Technical text</span>{T("Preliminary hydrogeological technical note", "Nota técnica hidrogeológica preliminar", "h3")}
    {stage("val", "In validation", "Em validação")}
-   {P("Method, data, blind-test results and limitations for a basin or aquifer, written to be read by a technical reviewer.", "Método, dados, resultados do teste cego e limitações para uma bacia ou aquífero, escrito para leitura por revisor técnico.")}
+   {P("Method, data, cross-validation results and limitations for a basin or aquifer, written to be read by a technical reviewer.", "Método, dados, resultados da validação cruzada espacial e limitações para uma bacia ou aquífero, escrito para leitura por revisor técnico.")}
    {P("Limit: not peer reviewed; base and thickness are preliminary.", "Limite: sem revisão por pares; base e espessura são preliminares.")}</article>
   <article class="card feat"><span class="k" data-pt="Hidroquímica">Hydrochemistry</span>{T("Historical hydrochemistry report by field", "Laudo hidroquímico histórico por campo", "h3")}
    {stage("pre", "Extracted, under review", "Extraído, em revisão")}
    {P("Water analyses extracted from well folders, with ionic balance, source page and review status for each one.", "Análises de água extraídas das pastas de poço, com balanço iônico, página de origem e situação de revisão de cada uma.")}
    {P("Limit: formation-water candidates still lack geological review; samples exist only where wells were tested.", "Limite: os candidatos a água de formação ainda não têm revisão geológica; só há amostra onde houve teste de poço.")}</article>
   <article class="card feat"><span class="k" data-pt="Modelo">Model</span>{T("Açu top model with uncertainty", "Modelo do topo do Açu com incerteza", "h3")}
-   {stage("val", "Top validated blind; base preliminary", "Topo validado às cegas; base preliminar")}
+   {stage("val", "Top validated by spatial cross-validation; base preliminary", "Topo validado em validação cruzada espacial; base preliminar")}
    {P("A 1-km grid of the depth to the top of the Açu Formation, with a 90% prediction interval and a map of where one new measurement reduces uncertainty most.", "Grade de 1 km da profundidade do topo da Formação Açu, com intervalo de previsão de 90% e mapa de onde uma medição nova mais reduz a incerteza.")}
    {P("Limit: Potiguar Basin only; lowest confidence in the eastern gap; no public fault layer.", "Limite: somente Bacia Potiguar; menor confiança no vazio leste; sem camada pública de falhas.")}</article>
  </div>
@@ -306,7 +306,7 @@ def build_servicos():
  <div class="g4">
   <div class="card feat"><span class="num">1</span>{T("Public sources", "Fontes públicas", "h3")}{P("ANP well folders, logs and registries; SIAGAS water wells; published studies used as references.", "Pastas de poço, perfis e cadastros da ANP; poços de água do SIAGAS; estudos publicados usados como referência.")}</div>
   <div class="card feat"><span class="num">2</span>{T("Read and extract", "Ler e extrair", "h3")}{P("OCR of scanned pages, extraction of tops, casing, cement, temperatures and water analyses, with the source page kept.", "OCR das páginas escaneadas e extração de topos, revestimento, cimento, temperaturas e análises de água, com a página de origem guardada.")}</div>
-  <div class="card feat"><span class="num">3</span>{T("Check", "Conferir", "h3")}{P("Ionic balance, unit checks, cross-reading of the original page, and a blind spatial test for models.", "Balanço iônico, conferência de unidades, releitura da página original e teste cego espacial para os modelos.")}</div>
+  <div class="card feat"><span class="num">3</span>{T("Check", "Conferir", "h3")}{P("Ionic balance, unit checks, cross-reading of the original page, and a spatial cross-validation for models.", "Balanço iônico, conferência de unidades, releitura da página original e validação cruzada espacial espacial para os modelos.")}</div>
   <div class="card feat"><span class="num">4</span>{T("Label the origin", "Rotular a origem", "h3")}{P("Each number is marked measured, extracted, calculated or inferred.", "Cada número é marcado como medido, extraído, calculado ou inferido.")}</div>
  </div>
  <p style="margin-top:16px"><a href="../index.html#origin" data-pt="Ver os quatro selos de origem">See the four origin badges</a> · <a href="../pesquisa/" data-pt="Ver a página de pesquisa e limitações">See the research and limitations page</a></p>
@@ -326,7 +326,7 @@ def build_servicos():
  <div class="sec-h">{T("Differentials", "Diferenciais", "span", "eyebrow")}{T("What is different about how we work.", "O que é diferente em como trabalhamos.", "h2", "", ' id="df-h"')}</div>
  <div class="g3">
   <div class="card feat">{T("Traceable to the page", "Rastreável até a página", "h3")}{P("Every extracted value carries its file and page. A reviewer can open the original.", "Todo valor extraído leva o arquivo e a página. O revisor pode abrir o original.")}</div>
-  <div class="card feat">{T("Uncertainty is part of the result", "A incerteza faz parte do resultado", "h3")}{P("Models are tested blind on whole 15-km blocks, and the interval is calibrated.", "Os modelos são testados às cegas em blocos inteiros de 15 km, e o intervalo é calibrado.")}</div>
+  <div class="card feat">{T("Uncertainty is part of the result", "A incerteza faz parte do resultado", "h3")}{P("Models are tested by spatial cross-validation on whole 15-km blocks, and the interval is calibrated.", "Os modelos são testados fora da amostra em blocos inteiros de 15 km, e o intervalo é calibrado.")}</div>
   <div class="card feat">{T("Negative results stay on record", "Resultado negativo fica registrado", "h3")}{P("What did not hold up is published with the same visibility as what did.", "O que não se sustentou é publicado com a mesma visibilidade do que se sustentou.")}</div>
  </div>
  <div class="warn" style="margin-top:20px">{T("<b>What we do not do.</b> We do not issue conclusions of contamination, expert opinions or accredited laboratory results, and we do not replace field measurement. Our deliverables say where to look first and how sure the records allow us to be.", "<b>O que não fazemos.</b> Não emitimos conclusão de contaminação, parecer pericial nem resultado de laboratório acreditado, e não substituímos a medição em campo. Nossas entregas dizem onde olhar primeiro e com que segurança os registros permitem afirmar.")}</div>
@@ -350,8 +350,8 @@ def build_pesquisa():
         (T("Screening of mature fields (ANP × SIAGAS)", "Triagem de campos maduros (ANP × SIAGAS)"), stage("ok", "Operational demonstration", "Demonstração operacional"),
          T("1,303 wells within 1 km of a registered fresh-water well", "1.303 poços a até 1 km de poço de água doce cadastrado"),
          T("Ceiling, not a verdict: about 10% approximate coordinates; about 830 with a strict filter", "Teto, não veredito: cerca de 10% de coordenadas aproximadas; cerca de 830 com filtro rigoroso")),
-        (T("Açu top model (Potiguar Basin)", "Modelo do topo do Açu (Bacia Potiguar)"), stage("val", "Top validated blind", "Topo validado às cegas"),
-         T("Median error 24 m in a spatial blind test", "Erro mediano de 24 m em teste cego espacial"),
+        (T("Açu top model (Potiguar Basin)", "Modelo do topo do Açu (Bacia Potiguar)"), stage("val", "Top validated by spatial cross-validation", "Topo validado em validação cruzada espacial"),
+         T("Median error 24 m in a spatial cross-validation", "Erro mediano de 24 m em validação cruzada espacial"),
          T("Not peer reviewed; lowest confidence in the eastern gap", "Sem revisão por pares; menor confiança no vazio leste")),
         (T("Açu base and thickness", "Base e espessura do Açu"), stage("pre", "Preliminary", "Preliminar"),
          T("Thickness median error 29 m (n = 280)", "Erro mediano da espessura 29 m (n = 280)"),
@@ -381,11 +381,11 @@ def build_pesquisa():
 </div></section>
 
 <section id="acu" aria-labelledby="ac-h"><div class="wrap">
- <div class="sec-h">{T("Açu Formation", "Formação Açu", "span", "eyebrow")}{T("Blind-test record, 8 Dec 2026 technical note.", "Registro do teste cego, nota técnica de 08/12/2026.", "h2", "", ' id="ac-h"')}</div>
+ <div class="sec-h">{T("Açu Formation", "Formação Açu", "span", "eyebrow")}{T("Cross-validation record, 8 Dec 2026 technical note.", "Registro da validação cruzada espacial, nota técnica de 08/12/2026.", "h2", "", ' id="ac-h"')}</div>
  <div class="g2">
   <div class="card feat"><h3 data-pt="Dados e grade">Data and grid</h3>
-   <ul><li data-pt="Topo a partir de 451 poços; 280 com a base lida.">Top from 451 wells; 280 with the base recorded.</li><li data-pt="Grade de 1 km com 22.232 células.">1-km grid of 22,232 cells.</li><li data-pt="Teste cego espacial em blocos de 15 km, 5 dobras.">Spatial blind test in 15-km blocks, 5 folds.</li></ul></div>
-  <div class="card feat"><h3 data-pt="Resultados do teste cego">Blind-test results</h3>
+   <ul><li data-pt="Topo a partir de 451 poços; 280 com a base lida.">Top from 451 wells; 280 with the base recorded.</li><li data-pt="Grade de 1 km com 22.232 células.">1-km grid of 22,232 cells.</li><li data-pt="Validação cruzada espacial em blocos de 15 km, 5 dobras.">Spatial spatial cross-validation in 15-km blocks, 5 folds.</li></ul></div>
+  <div class="card feat"><h3 data-pt="Resultados da validação cruzada espacial">Cross-validation results</h3>
    <ul><li data-pt="Erro mediano do topo: 24 m (krigagem com reforço) contra 27 m (krigagem ordinária).">Median error of the top: 24 m (kriging with reinforcement) vs 27 m (ordinary kriging).</li><li data-pt="Cobertura do intervalo nominal de 90%: 0,97 bruto, 0,89 calibrado.">Coverage of the nominal 90% interval: 0.97 raw, 0.89 calibrated.</li><li data-pt="Espessura (n = 280): erro mediano de 29 m. Preliminar.">Thickness (n = 280): median error 29 m. Preliminary.</li></ul></div>
   <div class="card feat"><h3 data-pt="Comparação com estudos publicados (preliminar)">Comparison with published studies (preliminary)</h3>
    <ul><li data-pt="Base: −84 ± 58 m contra 9 sondagens elétricas (CPRM/UFRN, 2007).">Base: −84 ± 58 m against 9 electrical soundings (CPRM/UFRN, 2007).</li><li data-pt="Base: +84 ± 94 m contra 7 poços do Apodi (ANA, 2010).">Base: +84 ± 94 m against 7 Apodi wells (ANA, 2010).</li><li data-pt="Espessura mediana do modelo: 316 m contra ~500 m (CPRM, 2012).">Median model thickness: 316 m vs ~500 m (CPRM, 2012).</li></ul></div>
@@ -478,7 +478,7 @@ def build_orquestra():
   <div class="card feat"><span class="num">52,752</span>{P("ANP well folders processed by OCR.", "pastas de poço da ANP processadas por OCR.")}{T("Read from document", "Lido do documento", "span", "tag l")}</div>
   <div class="card feat"><span class="num">~20,500</span>{P("log files (well logs).", "arquivos de perfis de poço.")}{T("Read from document", "Lido do documento", "span", "tag l")}</div>
   <div class="card feat"><span class="num">31,363</span>{P("ANP wells in the registry.", "poços da ANP no cadastro.")}{T("Measured", "Medido", "span", "tag m")}</div>
-  <div class="card feat"><span class="num">156,075</span>{P("SIAGAS water wells: 138,990 with conductivity, 97,681 fresh.", "poços de água do SIAGAS: 138.990 com condutividade, 97.681 doces.")}{T("Measured", "Medido", "span", "tag m")}</div>
+  <div class="card feat"><span class="num">157,282</span>{P("SIAGAS water wells: 138,990 with conductivity, 97,681 fresh.", "poços de água do SIAGAS: 138.990 com condutividade, 97.681 doces.")}{T("Measured", "Medido", "span", "tag m")}</div>
  </div>
  {P("Also held: 4,798 bottom-hole temperatures from 4,236 wells (2,910 after quality control) and 7,000 water analyses from 1,738 wells. Sources are public: ANP and SIAGAS (Geological Survey of Brazil), plus published studies used as references.", "Também constam 4.798 temperaturas de fundo de 4.236 poços (2.910 após o controle de qualidade) e 7.000 análises de água de 1.738 poços. As fontes são públicas: ANP e SIAGAS (Serviço Geológico do Brasil), mais estudos publicados usados como referência.", "note-s")}
 </div></section>
@@ -490,7 +490,7 @@ def build_orquestra():
   <li class="card"><div>{T("Read", "Ler", "h3")}{P("Scanned pages are converted to text by OCR, keeping the source file and page.", "Páginas escaneadas são convertidas em texto por OCR, mantendo o arquivo e a página de origem.")}</div></li>
   <li class="card"><div>{T("Extract", "Extrair", "h3")}{P("Formation tops, casing, cement, temperatures and water analyses become structured values.", "Topos de formação, revestimento, cimento, temperaturas e análises de água viram valores estruturados.")}</div></li>
   <li class="card"><div>{T("Check", "Conferir", "h3")}{P("Unit checks, ionic balance and rereading of the original page, with human review of what the automatic checks cannot settle.", "Conferência de unidades, balanço iônico e releitura da página original, com revisão humana do que as checagens automáticas não resolvem.")}</div></li>
-  <li class="card"><div>{T("Model and test blind", "Modelar e testar às cegas", "h3")}{P("Spatial models are tested on whole blocks hidden from the fit, and uncertainty is calibrated.", "Modelos espaciais são testados em blocos inteiros escondidos do ajuste, e a incerteza é calibrada.")}</div></li>
+  <li class="card"><div>{T("Model and test out of sample", "Modelar e testar fora da amostra", "h3")}{P("Spatial models are tested on whole blocks hidden from the fit, and uncertainty is calibrated.", "Modelos espaciais são testados em blocos inteiros escondidos do ajuste, e a incerteza é calibrada.")}</div></li>
   <li class="card"><div>{T("Report", "Reportar", "h3")}{P("Maps, sheets and notes carry the origin label of every number, and the decision log records what was tested and what did not hold.", "Mapas, fichas e notas levam o selo de origem de cada número, e o registro de decisões anota o que foi testado e o que não se sustentou.")}</div></li>
  </ol>
 </div></section>
@@ -542,12 +542,12 @@ def build_casos():
 </div></section>
 
 <section id="acu" aria-labelledby="c2-h"><div class="wrap">
- {stage("val", "Top validated blind; base preliminary", "Topo validado às cegas; base preliminar")}
+ {stage("val", "Top validated by spatial cross-validation; base preliminary", "Topo validado em validação cruzada espacial; base preliminar")}
  {T("Case 2 · Açu Formation, onshore Potiguar Basin", "Caso 2 · Formação Açu, Bacia Potiguar em terra", "h2", "", ' id="c2-h" style="margin:12px 0 20px"')}
  <figure class="fig card" style="margin:0 0 20px"><picture><source media="(max-width: 640px)" srcset="../assets/acu-infographic-mobile.webp" width="1080" height="1350"><img src="../assets/acu-infographic-1400.webp" srcset="../assets/acu-infographic-1400.webp 1400w, ../assets/acu-infographic.webp 3000w" sizes="(min-width: 1280px) 1160px, 100vw" width="3000" height="850" loading="lazy" decoding="async" alt="Three maps of the Açu aquifer in the Potiguar Basin: depth to the top, thickness (preliminary) and the 90% prediction interval of the top." data-pt-alt="Três mapas do aquífero Açu na Bacia Potiguar: profundidade do topo, espessura (preliminar) e intervalo de previsão de 90% do topo."></picture></figure>
  <div class="g2">
   <div class="card feat">{T("Question and data", "Pergunta e dados", "h3")}{P("Where is the top of the Açu, how deep, and how sure can we be? Tops read from 451 oil-well folders (280 with base), interpolated on a 1-km grid of 22,232 cells.", "Onde está o topo do Açu, a que profundidade e com que segurança? Topos lidos em 451 pastas de poços de petróleo (280 com base), interpolados numa grade de 1 km com 22.232 células.")}</div>
-  <div class="card feat">{T("Result", "Resultado", "h3")}{P("Median error of the top 24 m in a spatial blind test (15-km blocks, 5 folds), against 27 m for ordinary kriging. Coverage of the 90% interval: 0.97 raw, 0.89 calibrated.", "Erro mediano do topo de 24 m em teste cego espacial (blocos de 15 km, 5 dobras), contra 27 m da krigagem ordinária. Cobertura do intervalo de 90%: 0,97 bruto, 0,89 calibrado.")}</div>
+  <div class="card feat">{T("Result", "Resultado", "h3")}{P("Median error of the top 24 m in a spatial cross-validation (15-km blocks, 5 folds), against 27 m for ordinary kriging. Coverage of the 90% interval: 0.97 raw, 0.89 calibrated.", "Erro mediano do topo de 24 m em validação cruzada espacial (blocos de 15 km, 5 dobras), contra 27 m da krigagem ordinária. Cobertura do intervalo de 90%: 0,97 bruto, 0,89 calibrado.")}</div>
   <div class="card feat">{T("Limitation", "Limitação", "h3")}{P("Base and thickness are preliminary (thickness median error 29 m; differences from published studies of −84 ± 58 m and +84 ± 94 m). Lowest confidence in the eastern gap; no public fault layer.", "Base e espessura são preliminares (erro mediano da espessura de 29 m; diferenças de −84 ± 58 m e +84 ± 94 m em relação a estudos publicados). Menor confiança no vazio leste; sem camada pública de falhas.")}</div>
   <div class="card feat">{T("Documentation gap", "Lacuna de documentação", "h3")}{P("In 447 wells the file records where the Açu starts; in 67 it also documents casing or cement below that point. A missing record is not a missing barrier.", "Em 447 poços o arquivo registra onde começa o Açu; em 67 ele também documenta revestimento ou cimento abaixo desse ponto. Registro ausente não é barreira ausente.")}</div>
  </div>

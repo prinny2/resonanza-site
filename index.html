@@ -81,7 +81,7 @@ var l=localStorage.getItem('rz-lang')||(/[?&]lang=pt/.test(location.search)?'pt'
    <div class="stats">
     <div class="stat card"><b data-pt="52.752">52,752</b><span data-pt="pastas públicas de poços da ANP processadas por OCR">public ANP well folders processed by OCR</span><span class="tag l" data-pt="Lido do documento">Read from document</span></div>
     <div class="stat card"><b data-pt="1.303">1,303</b><span data-pt="poços de petróleo a até 1 km de poço de água doce: teto de triagem, não prova de contaminação">oil wells within 1 km of a fresh-water well: a screening ceiling, not proof of contamination</span><span class="tag c" data-pt="Calculado">Calculated</span></div>
-    <div class="stat card"><b>24 m</b><span data-pt="erro mediano do topo do Açu, em teste cego com blocos espaciais de 15 km">median error of the Açu top, blind test with 15-km spatial blocks</span><span class="tag c" data-pt="Calculado">Calculated</span></div>
+    <div class="stat card"><b>24 m</b><span data-pt="erro mediano do topo do Açu, em validação cruzada espacial com blocos espaciais de 15 km">median error of the Açu top, spatial cross-validation with 15-km spatial blocks</span><span class="tag c" data-pt="Calculado">Calculated</span></div>
    </div>
   </div>
 
@@ -109,7 +109,7 @@ var l=localStorage.getItem('rz-lang')||(/[?&]lang=pt/.test(location.search)?'pt'
    <div class="card"><h3 data-pt="O que fazemos">What we do</h3><ul>
     <li data-pt="Lemos documentos escaneados (OCR) e extraímos valores com arquivo e página de origem.">We read scanned documents (OCR) and extract values with their source file and page.</li>
     <li data-pt="Cruzamos bases públicas de petróleo e de água.">We cross-check public oil and water databases.</li>
-    <li data-pt="Modelamos com incerteza declarada e teste cego.">We model with stated uncertainty and blind testing.</li></ul></div>
+    <li data-pt="Modelamos com incerteza declarada e validação cruzada espacial.">We model with stated uncertainty and spatial cross-validation.</li></ul></div>
    <div class="card"><h3 data-pt="Para quem">For whom</h3><ul>
     <li data-pt="Operadoras de campos em terra.">Onshore field operators.</li>
     <li data-pt="Gestores de água e saneamento.">Water and sanitation managers.</li>
@@ -142,7 +142,7 @@ var l=localStorage.getItem('rz-lang')||(/[?&]lang=pt/.test(location.search)?'pt'
   </div>
   <div class="front">
    <a class="card" href="#near" data-evt="front_triagem"><span class="n" data-pt="1.303">1,303</span><h3 data-pt="Inteligência industrial e triagem de campos maduros">Industrial intelligence and screening of mature fields</h3><span class="stage ok" data-pt="Demonstração operacional">Operational demonstration</span><p data-pt="Poços de petróleo a até 1 km de poço de água doce cadastrado, ordenados para verificação. Um teto de triagem.">Oil wells within 1 km of a registered fresh-water well, ordered for verification. A screening ceiling.</p></a>
-   <a class="card" href="#result" data-evt="front_acu"><span class="n">24 m</span><h3 data-pt="Hidrogeologia e segurança hídrica: a Formação Açu">Hydrogeology and water security: the Açu Formation</h3><span class="stage val" data-pt="Topo validado às cegas; base preliminar">Top validated blind; base preliminary</span><p data-pt="Modelo de 1 km da profundidade do topo do aquífero, com incerteza calibrada.">A 1-km model of the depth to the aquifer top, with calibrated uncertainty.</p></a>
+   <a class="card" href="#result" data-evt="front_acu"><span class="n">24 m</span><h3 data-pt="Hidrogeologia e segurança hídrica: a Formação Açu">Hydrogeology and water security: the Açu Formation</h3><span class="stage val" data-pt="Topo validado em validação cruzada espacial; base preliminar">Top validated by spatial cross-validation; base preliminary</span><p data-pt="Modelo de 1 km da profundidade do topo do aquífero, com incerteza calibrada.">A 1-km model of the depth to the aquifer top, with calibrated uncertainty.</p></a>
    <a class="card" href="#water" data-evt="front_quimica"><span class="n" data-pt="7.000">7,000</span><h3 data-pt="Hidroquímica histórica">Historical hydrochemistry</h3><span class="stage pre" data-pt="Extraído, em revisão">Extracted, under review</span><p data-pt="Análises de água lidas nas pastas de poço, cada uma com arquivo e página. 114 candidatos aguardam revisão geológica.">Water analyses read from well folders, each with file and page. 114 candidates await geological review.</p></a>
    <a class="card" href="#heat" data-evt="front_geotermia"><span class="n" data-pt="25,6–28,9">25.6–28.9</span><h3 data-pt="Gradientes geotérmicos">Geothermal gradients</h3><span class="stage pre" data-pt="Preliminar">Preliminary</span><p data-pt="°C/km por bacia, a partir de 2.910 poços após o controle de qualidade. Modesto e mostrado como tal.">°C/km by basin, from 2,910 wells after quality control. Modest and shown as such.</p></a>
    <a class="card" href="orquestra/" data-evt="front_orquestra"><span class="n">Orquestra</span><h3 data-pt="Orquestra e infraestrutura própria">Orquestra and own infrastructure</h3><span class="stage ok" data-pt="Em uso">In use</span><p data-pt="O sistema que coleta, lê, confere e modela os registros públicos. Apenas descrição pública.">The system that collects, reads, checks and models the public records. Public description only.</p></a>
@@ -216,8 +216,8 @@ var l=localStorage.getItem('rz-lang')||(/[?&]lang=pt/.test(location.search)?'pt'
       <span class="tag l" data-pt="Lido do documento">Read from document</span> <span class="tag i" data-pt="Inferido">Inferred</span>
       <ul>
        <li data-pt="Topos de formação lidos em 451 arquivos antigos de poços de petróleo.">Formation tops read from 451 old oil-well files.</li>
-       <li data-pt="Cruzados com 156.075 poços de água públicos (SIAGAS).">Cross-checked against 156,075 public water wells (SIAGAS).</li>
-       <li data-pt="Defendemos o topo: erro mediano de 24 m em teste cego.">We defend the top: 24 m median error in a blind test.</li>
+       <li data-pt="Cruzados com 157.282 poços de água públicos (SIAGAS).">Cross-checked against 157,282 public water wells (SIAGAS).</li>
+       <li data-pt="Defendemos o topo: erro mediano de 24 m em validação cruzada espacial.">We defend the top: 24 m median error in spatial cross-validation.</li>
       </ul>
      </span>
     </button>
@@ -259,17 +259,17 @@ var l=localStorage.getItem('rz-lang')||(/[?&]lang=pt/.test(location.search)?'pt'
   <div class="sec-h">
    <span class="eyebrow" data-pt="Como funciona · Orquestra">How it works · Orquestra</span>
    <h2 id="how-h" data-pt="Do registro público à decisão, em seis passos.">From public record to decision, in six steps.</h2>
-   <p class="lead" data-pt="A máquina por trás se chama Orquestra. Ela lê, extrai, testa às cegas e só então desenha o mapa.">The machine behind it is called Orquestra. It reads, extracts, tests blind, and only then draws the map.</p>
+   <p class="lead" data-pt="A máquina por trás se chama Orquestra. Ela lê, extrai, testa fora da amostra e só então desenha o mapa.">The machine behind it is called Orquestra. It reads, extracts, tests out of sample, and only then draws the map.</p>
   </div>
   <div class="sources">
    <div class="src card"><b>52,752</b><span data-pt="pastas públicas de poços da ANP lidas por OCR<br>(PDFs escaneados)">public well folders from ANP read by OCR,<br>Brazil's oil regulator (scanned PDFs)</span></div>
-   <div class="src card"><b>156,075</b><span data-pt="poços de água públicos<br>(SIAGAS, Serviço Geológico do Brasil)">public water wells<br>(SIAGAS, Geological Survey of Brazil)</span></div>
+   <div class="src card"><b>157,282</b><span data-pt="poços de água públicos<br>(SIAGAS, Serviço Geológico do Brasil)">public water wells<br>(SIAGAS, Geological Survey of Brazil)</span></div>
   </div>
   <ol class="pipe">
    <li class="card"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h10l6 6v10H4z"/><path d="M14 4v6h6"/></svg></span><h3 data-pt="Registro público">Public records</h3><p data-pt="Relatórios de poço, perfis e cadastros que já são públicos.">Well reports, logs and registries that are already public.</p></li>
    <li class="card"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7V4h3M21 7V4h-3M3 17v3h3M21 17v3h-3"/><path d="M7 9h10M7 12h10M7 15h6"/></svg></span><h3 data-pt="Ler (OCR)">Read (OCR)</h3><p data-pt="Páginas escaneadas viram texto, com a página de origem guardada.">Scanned pages become text, with the source page kept.</p></li>
    <li class="card"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h10M4 18h6"/><path d="m16 15 2 2 4-4"/></svg></span><h3 data-pt="Extrair">Extract</h3><p data-pt="Topos de formação, química da água, revestimento, cimento e temperatura.">Formation tops, water chemistry, casing, cement and temperature.</p></li>
-   <li class="card"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="8" height="8"/><rect x="13" y="3" width="8" height="8"/><rect x="3" y="13" width="8" height="8"/><rect x="13" y="13" width="8" height="8" stroke-dasharray="2 2"/></svg></span><h3 data-pt="Validar às cegas">Validate blind</h3><p data-pt="Esconde um bloco de 15 km, prevê e compara.">Hide a 15-km block, predict it, compare.</p></li>
+   <li class="card"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="8" height="8"/><rect x="13" y="3" width="8" height="8"/><rect x="3" y="13" width="8" height="8"/><rect x="13" y="13" width="8" height="8" stroke-dasharray="2 2"/></svg></span><h3 data-pt="Validar fora da amostra">Validate out of sample</h3><p data-pt="Esconde um bloco de 15 km, prevê e compara.">Hide a 15-km block, predict it, compare.</p></li>
    <li class="card"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 6 6-2 6 2 6-2v14l-6 2-6-2-6 2z"/><path d="M9 4v14M15 6v14"/></svg></span><h3 data-pt="Mapa com incerteza">Map with uncertainty</h3><p data-pt="Cada célula de 1 km tem valor e margem.">Every 1-km cell has a value and a margin.</p></li>
    <li class="card"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5" fill="currentColor"/></svg></span><h3 data-pt="Decisão">Decisions</h3><p data-pt="Onde medir, quais poços olhar, onde furar.">Where to measure, which wells to check, where to drill.</p></li>
   </ol>
@@ -282,14 +282,14 @@ var l=localStorage.getItem('rz-lang')||(/[?&]lang=pt/.test(location.search)?'pt'
  <div class="wrap">
   <div class="sec-h">
    <span class="eyebrow" data-pt="Resultado · aquífero Açu">Result · Açu aquifer</span>
-   <h2 id="res-h" data-pt="451 poços, uma grade de 1 km, testada às cegas.">451 wells, one 1-km grid, tested blind.</h2>
-   <p class="lead" data-pt="O topo do Açu foi lido nos arquivos de 451 poços de petróleo (280 com a base lida) e interpolado numa grade de 1 km, com 22.232 células. No teste cego espacial em blocos de 15 km, com 5 dobras, o erro mediano do topo é de 24 m. Base e espessura são preliminares.">The Açu top was read from the files of 451 oil wells (280 with the base recorded) and interpolated onto a 1-km grid of 22,232 cells. In a spatial blind test with 15-km blocks and 5 folds, the median error of the top is 24 m. Base and thickness are preliminary.</p>
+   <h2 id="res-h" data-pt="451 poços, uma grade de 1 km, testada com validação cruzada espacial.">451 wells, one 1-km grid, tested by spatial cross-validation.</h2>
+   <p class="lead" data-pt="O topo do Açu foi lido nos arquivos de 451 poços de petróleo (280 com a base lida) e interpolado numa grade de 1 km, com 22.232 células. na validação cruzada espacial em blocos de 15 km, com 5 dobras, o erro mediano do topo é de 24 m. Base e espessura são preliminares.">The Açu top was read from the files of 451 oil wells (280 with the base recorded) and interpolated onto a 1-km grid of 22,232 cells. In a spatial cross-validation with 15-km blocks and 5 folds, the median error of the top is 24 m. Base and thickness are preliminary.</p>
   </div>
   <div class="res">
    <div class="card">
-    <h3 data-pt="Teste cego com blocos de 15 km">Blind test with 15-km blocks</h3>
+    <h3 data-pt="Validação cruzada com blocos de 15 km">Spatial cross-validation with 15-km blocks</h3>
     <svg viewBox="0 0 520 300" role="img" aria-labelledby="bt-t">
-     <title id="bt-t" data-pt="Esquema do teste cego: a bacia é dividida em blocos de 15 km; um bloco é escondido, o modelo prevê o topo nele usando só os outros blocos, e o erro é medido nos poços escondidos. Repete para cada bloco.">Blind-test scheme: the basin is split into 15-km blocks; one block is hidden, the model predicts the top inside it using only the other blocks, and the error is measured at the hidden wells. Repeat for every block.</title>
+     <title id="bt-t" data-pt="Esquema da validação cruzada espacial: a bacia é dividida em blocos de 15 km; um bloco é escondido, o modelo prevê o topo nele usando só os outros blocos, e o erro é medido nos poços escondidos. Repete para cada bloco.">Cross-validation scheme: the basin is split into 15-km blocks; one block is hidden, the model predicts the top inside it using only the other blocks, and the error is measured at the hidden wells. Repeat for every block.</title>
      <defs><pattern id="grid" width="52" height="52" patternUnits="userSpaceOnUse"><path d="M52 0H0V52" fill="none" stroke="var(--line2)" stroke-width="1"/></pattern>
       <clipPath id="basin"><path d="M40 70 Q70 30 120 40 Q150 60 190 90 Q260 80 330 92 Q400 80 450 110 Q490 150 470 200 Q420 230 330 220 Q250 240 170 232 Q90 240 50 200 Q20 140 40 70Z"/></clipPath></defs>
      <path d="M40 70 Q70 30 120 40 Q150 60 190 90 Q260 80 330 92 Q400 80 450 110 Q490 150 470 200 Q420 230 330 220 Q250 240 170 232 Q90 240 50 200 Q20 140 40 70Z" fill="var(--agua2)" stroke="var(--agua)" stroke-width="2"/>
@@ -311,7 +311,7 @@ var l=localStorage.getItem('rz-lang')||(/[?&]lang=pt/.test(location.search)?'pt'
     <p class="note" data-pt="Blocos espaciais evitam a trapaça comum: prever um poço usando o vizinho de 200 m.">Spatial blocks avoid the usual cheat: predicting a well from its neighbour 200 m away.</p>
    </div>
    <div class="card">
-    <h3 data-pt="Erro mediano no teste cego, em metros">Median error in the blind test, in metres</h3>
+    <h3 data-pt="Erro mediano na validação cruzada espacial, em metros">Median error in spatial cross-validation, in metres</h3>
     <div class="err-row">
      <div class="lbl"><span data-pt="Topo · krigagem com reforço">Top · kriging with reinforcement</span><span class="ok">24 m</span></div>
      <div class="track" role="img" aria-label="24 metres" data-pt-aria="24 metros"><i style="width:24%;background:var(--ok)"></i></div>
@@ -487,7 +487,7 @@ var l=localStorage.getItem('rz-lang')||(/[?&]lang=pt/.test(location.search)?'pt'
    <div class="card k">
     <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m7.5 12.5 3 3 6-6.5"/></svg><span data-pt="O que sabemos">What we know</span></h3>
     <ul>
-     <li><span data-pt="A profundidade do topo do Açu, com erro mediano de 24 m em teste cego.">The depth to the top of the Açu, with a 24 m median error in a blind test.</span></li>
+     <li><span data-pt="A profundidade do topo do Açu, com erro mediano de 24 m em validação cruzada espacial.">The depth to the top of the Açu, with a 24 m median error in spatial cross-validation.</span></li>
      <li><span data-pt="Onde uma medição nova reduz mais a incerteza.">Where one new measurement reduces uncertainty most.</span></li>
      <li><span data-pt="Gradientes geotérmicos a partir de 4.236 poços: ~26–29 °C/km nas bacias principais.">Geothermal gradients from 4,236 wells: ~26–29 °C/km in the main basins.</span></li>
      <li><span data-pt="Em quais 67 de 447 poços o arquivo público documenta revestimento abaixo do topo do Açu.">In which 67 of 447 wells the public file documents casing below the Açu top.</span></li>
@@ -518,7 +518,7 @@ var l=localStorage.getItem('rz-lang')||(/[?&]lang=pt/.test(location.search)?'pt'
   <div class="orig">
    <div class="card"><span class="tag m" data-pt="Medido">Measured</span><p data-pt="Alguém mediu no campo ou no laboratório.">Someone measured it, in the field or in a lab.</p><p class="ex" data-pt="Ex.: sal medido num poço de água público.">E.g. salinity measured in a public water well.</p></div>
    <div class="card"><span class="tag l" data-pt="Lido do documento">Read from document</span><p data-pt="Extraído de um arquivo antigo, com a página de origem guardada.">Extracted from an old file, with the source page kept.</p><p class="ex" data-pt="Ex.: topos de formação em 451 arquivos.">E.g. formation tops in 451 files.</p></div>
-   <div class="card"><span class="tag c" data-pt="Calculado">Calculated</span><p data-pt="Derivado de dados acima por uma conta declarada.">Derived from the data above by a stated formula.</p><p class="ex" data-pt="Ex.: erro mediano de 24 m no teste cego.">E.g. the 24 m median blind-test error.</p></div>
+   <div class="card"><span class="tag c" data-pt="Calculado">Calculated</span><p data-pt="Derivado de dados acima por uma conta declarada.">Derived from the data above by a stated formula.</p><p class="ex" data-pt="Ex.: erro mediano de 24 m na validação cruzada espacial.">E.g. the 24 m median cross-validation error.</p></div>
    <div class="card"><span class="tag i" data-pt="Inferido">Inferred</span><p data-pt="Estimado por um modelo, sempre com incerteza.">Estimated by a model, always with uncertainty.</p><p class="ex" data-pt="Ex.: a grade de 1 km do Açu.">E.g. the 1-km Açu grid.</p></div>
   </div>
  </div>

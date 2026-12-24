@@ -49,14 +49,14 @@ var l=localStorage.getItem('rz-lang')||(/[?&]lang=pt/.test(location.search)?'pt'
 <header class="top">
  <div class="wrap">
   <a class="brand" href="./" aria-label="ResonAnza, home" data-pt-aria="ResonAnza, início"><img src="favicon.png" srcset="favicon.png 1x, logo.png 4x" alt="" width="32" height="32">Reson<span>Anza</span></a>
-  <nav class="nav" aria-label="Sections" data-pt-aria="Seções"><a href="index.html#frentes" data-pt="Frentes">Areas of work</a><a href="servicos/" data-pt="Serviços">Services</a><a href="pesquisa/" data-pt="Pesquisa">Research</a><a href="orquestra/" data-pt="Orquestra">Orquestra</a><a href="casos/" data-pt="Casos">Cases</a><a href="publicacoes/" data-pt="Publicações">Publications</a><a href="parcerias/" data-pt="Contato">Contact</a></nav>
+  <nav class="nav" aria-label="Sections" data-pt-aria="Seções"><a href="index.html#frentes" data-pt="Frentes">Areas of work</a><a href="servicos/" data-pt="Serviços">Services</a><a href="#atlas" data-pt="Atlas Aberto">Open Atlas</a><a href="pesquisa/" data-pt="Pesquisa">Research</a><a href="orquestra/" data-pt="Orquestra">Orquestra</a><a href="casos/" data-pt="Casos">Cases</a><a href="publicacoes/" data-pt="Publicações">Publications</a><a href="parcerias/" data-pt="Contato">Contact</a></nav>
   <div class="tools">
    <button class="btn-i" id="lang" type="button" aria-label="Ver em português" data-pt-aria="View in English"><span class="l-en">EN</span><span aria-hidden="true">·</span><span class="l-pt">PT</span></button>
    <button class="btn-i" id="theme" type="button" aria-label="Switch light or dark theme" data-pt-aria="Alternar tema claro ou escuro">
     <svg class="ic-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
     <svg class="ic-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
    </button>
-   <details class="menu" id="menu"><summary class="btn-i" aria-label="Menu" data-pt-aria="Menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></summary><nav class="menu-p" aria-label="Sections" data-pt-aria="Seções"><a href="index.html#frentes" data-pt="Frentes">Areas of work</a><a href="servicos/" data-pt="Serviços">Services</a><a href="pesquisa/" data-pt="Pesquisa">Research</a><a href="orquestra/" data-pt="Orquestra">Orquestra</a><a href="casos/" data-pt="Casos">Cases</a><a href="publicacoes/" data-pt="Publicações">Publications</a><a href="parcerias/" data-pt="Contato">Contact</a></nav></details>
+   <details class="menu" id="menu"><summary class="btn-i" aria-label="Menu" data-pt-aria="Menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></summary><nav class="menu-p" aria-label="Sections" data-pt-aria="Seções"><a href="index.html#frentes" data-pt="Frentes">Areas of work</a><a href="servicos/" data-pt="Serviços">Services</a><a href="#atlas" data-pt="Atlas Aberto">Open Atlas</a><a href="pesquisa/" data-pt="Pesquisa">Research</a><a href="orquestra/" data-pt="Orquestra">Orquestra</a><a href="casos/" data-pt="Casos">Cases</a><a href="publicacoes/" data-pt="Publicações">Publications</a><a href="parcerias/" data-pt="Contato">Contact</a></nav></details>
   </div>
  </div>
 </header>
@@ -74,9 +74,9 @@ var l=localStorage.getItem('rz-lang')||(/[?&]lang=pt/.test(location.search)?'pt'
     <div class="cta">
      <a class="btn p" href="mailto:contato@resonanza.com.br" data-mail="demo" data-evt="cta_demo" data-pt="Solicitar demonstração">Request a demonstration</a>
      <a class="btn s" href="servicos/" data-pt="Ver serviços e entregas">See services and deliverables</a>
-     <a class="btn s" href="#frentes" data-pt="Ver a evidência">See the evidence</a>
+     <a class="btn s" href="#atlas" data-pt="Atlas aberto da água">Open Water Atlas</a><a class="btn s" href="#frentes" data-pt="Ver a evidência">See the evidence</a>
     </div>
-    <p style="margin-top:18px"><span class="refdate"><span data-pt="Data de referência">Reference date</span> <b data-pt="16/12/2026">16 Dec 2026</b></span></p>
+    <p style="margin-top:18px"><span class="refdate"><span data-pt="Data de referência">Reference date</span> <b data-pt="24/12/2026">24 Dec 2026</b></span></p>
    </div>
    <div class="stats">
     <div class="stat card"><b data-pt="52.752">52,752</b><span data-pt="pastas públicas de poços da ANP processadas por OCR">public ANP well folders processed by OCR</span><span class="tag l" data-pt="Lido do documento">Read from document</span></div>
@@ -541,6 +541,40 @@ var l=localStorage.getItem('rz-lang')||(/[?&]lang=pt/.test(location.search)?'pt'
  </div>
 </section>
 
+<!-- OPEN WATER ATLAS -->
+<section class="alt" id="atlas" aria-labelledby="atlas-h">
+ <div class="wrap">
+  <div class="sec-h">
+   <span class="eyebrow" data-pt="Ciência aberta · Água Brasil Aberto">Open Science · Agua Brasil Aberto</span>
+   <h2 id="atlas-h" data-pt="Brazil Open Subsurface Water Atlas: ciência e engenharia em acesso livre.">Brazil Open Subsurface Water Atlas: science and engineering in the open.</h2>
+   <p class="lead" data-pt="Abrimos publicamente os cruzamentos auditados de dados públicos (ANP, SIAGAS, RIMAS, GRACE e laudos históricos) sob AGPL-3.0 e CC BY-SA 4.0, com dois caminhos complementares e limites explícitos.">We released audited public-register cross-matches (ANP, SIAGAS, RIMAS, GRACE and legacy reports) under AGPL-3.0 and CC BY-SA 4.0, organized into two complementary paths with explicit limits.</p>
+  </div>
+  <div class="cta" style="margin:0 0 22px">
+   <a class="btn p" href="https://prinny2.github.io/agua-brasil-aberto/" data-pt="Explorar a Ciência (Mapa interativo)">Explore the Science (Interactive Map)</a>
+   <a class="btn p" href="https://prinny2.github.io/agua-brasil-aberto/docs/engineering.html" data-pt="Explorar a Engenharia (9 casos)">Explore the Engineering (9 Case Studies)</a>
+   <a class="btn s" href="https://prinny2.github.io/agua-brasil-aberto/docs/recruiters.html" data-pt="Recrutadores (90s)">For Recruiters (90s)</a>
+   <a class="btn s" href="https://prinny2.github.io/agua-brasil-aberto/docs/barcarena.html" data-pt="Barcarena e Pará">Barcarena &amp; Pará</a>
+   <a class="btn s" href="https://prinny2.github.io/agua-brasil-aberto/docs/potiguar.html" data-pt="Potiguar e Açu">Potiguar &amp; Açu</a>
+   <a class="btn s" href="https://github.com/prinny2/agua-brasil-aberto" data-pt="Repositório GitHub (v1.3.0)">GitHub Repository (v1.3.0)</a>
+  </div>
+  <div class="front" style="margin-bottom:20px">
+   <figure class="fig card" style="margin:0">
+    <img src="assets/brazil-onshore-water-screening-map.png" loading="lazy" alt="Brazil onshore oil wells and groundwater screening map across 19 states and 20 basins" data-pt-alt="Mapa nacional de triagem de poços em terra e água subterrânea em 19 estados e 20 bacias">
+    <figcaption class="figcap"><span data-pt="Triagem nacional: 31.363 poços ANP × 157.282 poços SIAGAS em 26 estados e 44 bacias. Proximidade é triagem, não prova.">National screening: 31,363 ANP oil wells × 157,282 SIAGAS water wells across 26 states and 44 basins. Proximity is triage, not proof.</span></figcaption>
+   </figure>
+   <figure class="fig card" style="margin:0">
+    <img src="assets/para-barcarena-groundwater-public-data.png" loading="lazy" alt="Pará and Barcarena public SIAGAS groundwater wells and RIMAS monitoring gap" data-pt-alt="Poços públicos do SIAGAS no Pará e em Barcarena e lacuna RIMAS">
+    <figcaption class="figcap"><span data-pt="Pará e Barcarena: 3.313 poços no Pará e 76 em Barcarena (51% sem aquífero informado); estação RIMAS prevista em 2012 para Paragominas nunca instalada.">Pará &amp; Barcarena: 3,313 Pará wells and 76 in Barcarena (51% unlabeled aquifer); RIMAS station planned in 2012 for Paragominas never installed.</span></figcaption>
+   </figure>
+  </div>
+  <figure class="fig card" style="margin-bottom:18px">
+   <img src="assets/acu_cross_section_ns.svg" loading="lazy" alt="Potiguar Basin real N-S geological cross-section of the Açu aquifer" data-pt-alt="Seção geológica N-S real do aquífero Açu na Bacia Potiguar">
+   <figcaption class="figcap"><span data-pt="Bacia Potiguar: seção N-S real do aquífero Açu gerada da grade de 1 km (451 poços em validação cruzada espacial: 24 m até 10 km; cobertura de 88,5%).">Potiguar Basin: real N-S cross-section of the Açu aquifer from the 1-km grid (451 wells under spatial CV: 24 m within 10 km; 88.5% coverage).</span></figcaption>
+  </figure>
+  <div class="neg card"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/></svg><span data-pt="<b>Fronteira público × privado:</b> o atlas publica apenas bases públicas derivadas, figuras e código reprodutível (AGPL-3.0 / CC BY-SA 4.0). O motor interno Orquestra, protótipos sem depósito e arquivos comerciais permanecem privados."><b>Public vs. private boundary:</b> the atlas releases strictly derived public datasets, figures and reproducible code (AGPL-3.0 / CC BY-SA 4.0). The internal Orquestra engine, unfiled prototypes and commercial files remain private.</span></div>
+ </div>
+</section>
+
 <!-- CONTACT -->
 <section id="contato" aria-labelledby="ct-h" style="padding-top:0"><div class="wrap"><div class="cta-band card">
    <h2 data-pt="Escolha como começar." id="ct-h">Choose how to start.</h2>
@@ -559,7 +593,7 @@ var l=localStorage.getItem('rz-lang')||(/[?&]lang=pt/.test(location.search)?'pt'
     <p data-pt="Inteligência geocientífica aplicada à água, à energia e à integridade de poços. Empresa brasileira.">Applied geoscience intelligence for water, energy and well integrity. Brazilian company.</p>
     <p data-pt="Os números trazem data de referência: 16/12/2026 (registros da Orquestra).">Figures carry a reference date: 16 Dec 2026 (Orquestra records).</p>
    </div>
-   <div><h2 data-pt="Navegação">Navigation</h2><ul><li><a href="index.html#frentes" data-pt="Frentes">Areas of work</a></li><li><a href="servicos/" data-pt="Serviços">Services</a></li><li><a href="pesquisa/" data-pt="Pesquisa">Research</a></li><li><a href="orquestra/" data-pt="Orquestra">Orquestra</a></li><li><a href="casos/" data-pt="Casos">Cases</a></li><li><a href="publicacoes/" data-pt="Publicações">Publications</a></li><li><a href="parcerias/" data-pt="Contato">Contact</a></li></ul></div>
+   <div><h2 data-pt="Navegação">Navigation</h2><ul><li><a href="index.html#frentes" data-pt="Frentes">Areas of work</a></li><li><a href="servicos/" data-pt="Serviços">Services</a></li><li><a href="#atlas" data-pt="Atlas Aberto">Open Atlas</a><a href="pesquisa/" data-pt="Pesquisa">Research</a></li><li><a href="orquestra/" data-pt="Orquestra">Orquestra</a></li><li><a href="casos/" data-pt="Casos">Cases</a></li><li><a href="publicacoes/" data-pt="Publicações">Publications</a></li><li><a href="parcerias/" data-pt="Contato">Contact</a></li></ul></div>
    <div><h2 data-pt="Contato e dados">Contact and data</h2><ul>
     <li><a href="mailto:contato@resonanza.com.br" data-evt="contact_email" data-mail="gen">contato@resonanza.com.br</a></li>
     <li><a href="https://wa.me/5591992875776" rel="noopener" data-evt="contact_whatsapp">WhatsApp</a></li>

@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PDF vira planilha hoje · Vinícius Freire · ResonAnza Dados</title>
+<meta name="description" content="PDF vira Excel no mesmo dia. Amostra grátis de 1 página no WhatsApp, em 30 minutos. Pacote de R$ 120 no Pix, entrega em até 6 horas. Belém-PA, atendimento em todo o Brasil.">
+<link rel="icon" type="image/png" href="../favicon.png">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="canonical" href="https://resonanza.com.br/dados/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://resonanza.com.br/dados/">
+<meta property="og:title" content="Seu PDF vira planilha hoje">
+<meta property="og:description" content="Mande 1 página no WhatsApp. Amostra grátis em 30 minutos. Pacote do dia: R$ 120 no Pix, entrega em até 6 horas.">
+<meta property="og:image" content="https://resonanza.com.br/og.jpg?v=2026-12-16">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--papel:#F5F2EA;--papel2:#ECE7DA;--tinta:#15171B;--cinza:#5C5F66;--linha:#D9D3C4;--verde:#0E5A47;--verde2:#0A3F32;--ambar:#E8A33D;--branco:#FFFDF8}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--papel);color:var(--tinta);font:17px/1.6 "IBM Plex Sans",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.w{max-width:1120px;margin:0 auto;padding:0 28px}
+.serif{font-family:"Instrument Serif",Georgia,serif;font-weight:400;letter-spacing:-.01em}
+.mono{font-family:"IBM Plex Mono",monospace}
+.kick{font:500 12px/1 "IBM Plex Mono",monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--verde)}
+/* topo */
+nav{display:flex;justify-content:space-between;align-items:center;padding:22px 0}
+.marca{font:600 15px/1 "IBM Plex Sans";letter-spacing:.01em}.marca span{color:var(--cinza);font-weight:400}
+nav .links a{font-size:14px;color:var(--cinza);text-decoration:none;margin-left:22px}nav .links a:hover{color:var(--tinta)}
+/* hero */
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center;padding:48px 0 72px}
+h1{font-size:clamp(46px,6.4vw,84px);line-height:.98;margin:18px 0 22px}
+h1 em{font-style:italic;color:var(--verde)}
+.sub{font-size:19px;color:var(--cinza);max-width:520px}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.bt{display:inline-flex;align-items:center;gap:8px;padding:15px 22px;border-radius:999px;font:600 15px/1 "IBM Plex Sans";text-decoration:none;border:1.5px solid var(--tinta);transition:transform .15s,background .15s}
+.bt:hover{transform:translateY(-1px)}
+.bt.p{background:var(--tinta);color:var(--papel)}.bt.p:hover{background:var(--verde);border-color:var(--verde)}
+.bt.s{background:transparent}
+.nota{margin-top:18px;font-size:13px;color:var(--cinza)}.nota a{color:var(--verde);font-weight:600;text-decoration:none}
+/* antes e depois */
+.vis{display:grid;grid-template-columns:1fr auto 1.15fr;gap:14px;align-items:center}
+.pdf{position:relative;background:var(--branco);border:1px solid var(--linha);border-radius:6px;box-shadow:0 24px 50px -28px rgba(21,23,27,.35);padding:22px 20px}
+.pdf .t{font:500 11px/1 "IBM Plex Mono";color:var(--cinza);display:flex;justify-content:space-between;margin-bottom:18px}
+.pdf .loja{font:400 26px/1.05 "Instrument Serif",Georgia,serif;margin:6px 0 8px}
+.pdf .meta{font:12px/1.45 "IBM Plex Mono",monospace;color:var(--cinza)}
+.pdf .item{display:flex;justify-content:space-between;gap:12px;font-size:13.5px;padding:9px 0;border-top:1px dashed var(--linha)}
+.pdf .total{display:flex;justify-content:space-between;margin-top:8px;padding-top:10px;border-top:1.5px solid var(--tinta);font-weight:600}
+.pdf .carimbo{position:absolute;right:16px;bottom:18px;border:1.5px solid #B9B2A3;color:#9A9384;font:500 10px/1 "IBM Plex Mono";padding:6px 8px;transform:rotate(-8deg);border-radius:3px}
+.aviso-teste{margin-top:10px;font-size:12.5px;color:var(--cinza)}
+.seta{width:48px;height:48px;border-radius:50%;background:var(--ambar);display:grid;place-items:center;font-size:22px;box-shadow:0 10px 24px -10px rgba(232,163,61,.8)}
+.xls{background:var(--branco);border:1px solid var(--linha);border-radius:8px;box-shadow:0 30px 60px -30px rgba(14,90,71,.45);overflow:hidden}
+.xls .barra{background:var(--verde);color:#E9F2EE;font:500 11px/1 "IBM Plex Mono";padding:10px 14px;display:flex;justify-content:space-between}
+.xls table{width:100%;border-collapse:collapse;font:12.5px/1.2 "IBM Plex Mono"}
+.xls th{background:var(--papel2);text-align:left;font-weight:500;color:var(--cinza);padding:8px 10px;border-bottom:1px solid var(--linha)}
+.xls td{padding:8px 10px;border-bottom:1px solid #EFEADF}.xls td.v{text-align:right}
+.xls .ok{color:var(--verde);font-weight:500}
+.xls .rod{font:11px/1 "IBM Plex Mono";color:var(--verde);padding:10px 14px;background:#F1F6F3}
+/* faixa de prova */
+.prova{border-top:1px solid var(--linha);border-bottom:1px solid var(--linha);background:var(--papel2)}
+.prova .w{display:grid;grid-template-columns:repeat(4,1fr)}
+.prova div div{padding:30px 22px;border-left:1px solid var(--linha)}.prova div div:first-child{border-left:0}
+.n{font-size:52px;line-height:1}.n small{font-size:24px}
+.prova p{font-size:14px;color:var(--cinza);margin-top:8px}
+section{padding:96px 0}
+h2{font-size:clamp(36px,4.4vw,56px);line-height:1.02;margin:14px 0 18px;max-width:760px}
+.lead{color:var(--cinza);max-width:640px;font-size:18px}
+/* passos */
+.passos{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:44px}
+.passo{background:var(--branco);border:1px solid var(--linha);border-radius:14px;padding:28px}
+.passo .num{font-size:44px;color:var(--verde);line-height:1}
+.passo h3{font-size:19px;margin:14px 0 8px}.passo p{color:var(--cinza);font-size:15.5px}
+/* oferta */
+.oferta{background:var(--verde2);color:#EEF3EF;border-radius:24px;padding:56px;display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center;position:relative;overflow:hidden}
+.oferta:after{content:"";position:absolute;right:-120px;top:-120px;width:360px;height:360px;border-radius:50%;background:radial-gradient(circle,rgba(232,163,61,.35),transparent 65%)}
+.oferta .kick{color:var(--ambar)}
+.oferta h2{color:#fff;margin-bottom:12px}
+.oferta ul{list-style:none;margin-top:18px}.oferta li{padding:9px 0;border-top:1px solid rgba(255,255,255,.12);font-size:16px}
+.oferta li b{color:var(--ambar);font-weight:500}
+.preco{text-align:center;position:relative;z-index:1}
+.preco .v{font-size:110px;line-height:.9;color:#fff}.preco .v sup{font-size:34px;vertical-align:top;margin-right:6px}
+.preco p{color:#B8CBC3;margin:10px 0 24px;font-size:15px}
+.preco .bt{background:var(--ambar);border-color:var(--ambar);color:var(--tinta)}
+/* tabela de preços */
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:44px}
+.card{background:var(--branco);border:1px solid var(--linha);border-radius:14px;padding:26px;display:flex;flex-direction:column}
+.card h3{font-size:18px}.card .inc{color:var(--cinza);font-size:14.5px;margin:8px 0 22px;flex:1}
+.card .rs{display:flex;align-items:baseline;justify-content:space-between;border-top:1px solid var(--linha);padding-top:16px}
+.card .rs b{font:400 34px/1 "Instrument Serif"}.card .rs span{font-size:13px;color:var(--cinza)}
+/* para quem */
+.quem{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:44px;border-top:1px solid var(--tinta)}
+.quem div{padding:26px 22px 26px 0}.quem h3{font:400 26px/1.1 "Instrument Serif";margin-bottom:10px}.quem p{color:var(--cinza);font-size:15px}
+/* confiança */
+.conf{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:40px}
+.conf h3{font-size:17px;margin-bottom:6px}.conf p{color:var(--cinza);font-size:15px}
+.conf .ic{width:38px;height:38px;border-radius:50%;background:var(--papel2);border:1px solid var(--linha);display:grid;place-items:center;margin-bottom:14px;font-size:17px}
+/* faq */
+details{border-top:1px solid var(--linha);padding:22px 0}details:last-child{border-bottom:1px solid var(--linha)}
+summary{cursor:pointer;font-size:19px;font-weight:500;list-style:none;display:flex;justify-content:space-between}
+summary:after{content:"+";font:400 28px/1 "Instrument Serif";color:var(--verde)}details[open] summary:after{content:"–"}
+details p{color:var(--cinza);margin-top:10px;max-width:760px}
+/* formulário */
+.form{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:start}
+form{background:var(--branco);border:1px solid var(--linha);border-radius:18px;padding:32px}
+label{display:block;font-size:13px;font-weight:500;margin:16px 0 6px}label:first-child{margin-top:0}
+input,select,textarea{width:100%;font:16px "IBM Plex Sans";padding:13px 14px;border:1px solid var(--linha);border-radius:10px;background:var(--papel);color:var(--tinta)}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--verde);border-color:transparent}
+textarea{min-height:120px;resize:vertical}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.isca{position:absolute;left:-9999px}
+form .bt{width:100%;justify-content:center;margin-top:22px;cursor:pointer}
+#msg{margin-top:14px;font-size:15px}
+.priv{font-size:12.5px;color:var(--cinza);margin-top:12px}
+footer{border-top:1px solid var(--linha);padding:36px 0 60px;font-size:14px;color:var(--cinza)}
+footer .w{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.en{background:var(--papel2);border-radius:14px;padding:22px 26px;margin-top:40px;font-size:15px;color:var(--cinza)}
+.en b{color:var(--tinta)}
+*{min-width:0}
+@media(max-width:880px){.hero,.oferta,.form{grid-template-columns:1fr}.vis{grid-template-columns:1fr;justify-items:center}.seta{transform:rotate(90deg)}.prova .w,.quem{grid-template-columns:1fr 1fr}.passos,.cards,.conf{grid-template-columns:1fr}.oferta{padding:34px}.preco .v{font-size:88px}nav .links{display:none}section{padding:70px 0}.prova div div:nth-child(3){border-left:0}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="w">
+<nav><div class="marca">Vinícius Freire <span>· dados</span></div>
+<div class="links"><a href="#como">Como funciona</a><a href="#precos">Fora do pacote</a><a href="#perguntas">Perguntas</a><a href="#pedir">Pedir amostra</a><a href="../">ResonAnza</a></div></nav>
+
+<header class="hero">
+<div>
+<div class="kick">Belém-PA · atendimento em todo o Brasil</div>
+<h1 class="serif">Seu PDF vira planilha <em>hoje.</em></h1>
+<p class="sub">Extrato, relatório, nota e tabela travada em PDF viram Excel limpo, conferido e pronto para usar. Sem digitar nada de novo.</p>
+<div class="ctas"><a class="bt p" data-zap href="#pedir">Quero a amostra no WhatsApp →</a><a class="bt s" href="#oferta">Ver o pacote de R$ 120</a></div>
+<p class="nota">Amostra de 1 página ou 50 linhas em até 30 minutos, antes de qualquer pagamento. WhatsApp <a data-zap href="#pedir">(91) 99287-5776</a>.</p>
+</div>
+<div>
+<div class="vis" aria-label="Teste real: cinco recibos digitalizados viraram uma planilha, 25 de 25 campos">
+<div class="pdf"><div class="t"><span>recibo_01.pdf</span><span>teste</span></div>
+<p class="loja">Papelaria Aurora</p>
+<p class="meta">11.222.333/0001-81<br>01/12/2026</p>
+<p class="item"><span>Papel A4</span><span>× 2</span></p>
+<p class="item"><span>Caneta azul</span><span>× 10</span></p>
+<p class="total"><span>Total</span><span>128,40</span></p>
+</div>
+<div class="seta" aria-hidden="true">→</div>
+<div class="xls"><div class="barra"><span>recibos.xlsx</span><span>5 linhas</span></div>
+<table><thead><tr><th>Data</th><th>Emitente</th><th style="text-align:right">Valor</th></tr></thead>
+<tbody>
+<tr><td>01/12</td><td>Papelaria Aurora</td><td class="v">128,40</td></tr>
+<tr><td>02/12</td><td>Mercado Horizonte</td><td class="v">76,25</td></tr>
+<tr><td>03/12</td><td>Oficina do Norte</td><td class="v">340,00</td></tr>
+<tr><td>04/12</td><td>Casa das Plantas</td><td class="v">59,90</td></tr>
+<tr><td>05/12</td><td>Grafica Tucuma</td><td class="v ok">215,50</td></tr>
+</tbody></table>
+<div class="rod">✓ teste interno · 25 de 25 campos · 0 ilegíveis</div></div>
+</div>
+<p class="aviso-teste">Recibos do teste, feitos para medir a leitura. Não são de cliente.</p>
+</div>
+</header>
+</div>
+
+<div class="prova"><div class="w">
+<div><div class="n serif">25<small>/25</small></div><p>campos certos no teste com recibos digitalizados</p></div>
+<div><div class="n serif">30<small>min</small></div><p>para a amostra de 1 página ou 50 linhas, antes do Pix</p></div>
+<div><div class="n serif">0</div><p>falhas de leitura em 32 PDFs, metade escaneados</p></div>
+<div><div class="n serif">6<small>h</small></div><p>prazo máximo do pacote do dia, depois do Pix</p></div>
+</div></div>
+
+<section id="como"><div class="w">
+<div class="kick">Como funciona</div>
+<h2 class="serif">Você vê o resultado antes de pagar.</h2>
+<p class="lead">Nada de orçamento demorado. Você manda um pedaço, eu devolvo pronto, e só então combinamos o resto.</p>
+<div class="passos">
+<div class="passo"><div class="num serif">1</div><h3>Mande 1 página</h3><p>No WhatsApp (91) 99287-5776. Diga as colunas: data, descrição, valor, o que separar. O formulário é só para quem ainda não tem o arquivo.</p></div>
+<div class="passo"><div class="num serif">2</div><h3>Receba a amostra</h3><p>Em até 30 minutos, 1 página ou 50 linhas prontas, sem custo. Se não servir, acabou aí.</p></div>
+<div class="passo"><div class="num serif">3</div><h3>Pix e entrega</h3><p>Aprovou a amostra? Pix, e o arquivo completo chega em até 6 horas, com o relatório do que foi conferido.</p></div>
+</div>
+</div></section>
+
+<div class="w" id="oferta">
+<div class="oferta">
+<div>
+<div class="kick">Pacote do dia</div>
+<h2 class="serif">Uma planilha pronta, no mesmo dia.</h2>
+<p style="color:#B8CBC3">Escolha uma das duas:</p>
+<ul>
+<li><b>PDF → Excel.</b> Até 8 páginas com texto selecionável, tabelas organizadas em colunas.</li>
+<li><b>Planilha limpa.</b> Até 2.000 linhas: duplicatas fora, datas e telefones num formato só, registro do que mudou.</li>
+</ul>
+</div>
+<div class="preco">
+<div class="v serif"><sup>R$</sup>120</div>
+<p>no Pix · entrega em até 6 horas</p>
+<a class="bt" data-zap href="#pedir">Mandar 1 página no WhatsApp →</a>
+</div>
+</div>
+</div>
+
+<section id="precos"><div class="w">
+<div class="kick">Se passar do pacote</div>
+<h2 class="serif">Eu orço antes de começar.</h2>
+<p class="lead">Mais de 8 páginas, mais de 2.000 linhas, tabela torta, várias bases ou um script. O valor fecha antes de eu mexer no arquivo. O pacote do dia continua R$ 120.</p>
+<div class="ctas"><a class="bt p" data-zap href="#pedir">Mandar o arquivo no WhatsApp →</a><a class="bt s" href="https://plani-limpa.delightfulpond-12f095df.brazilsouth.azurecontainerapps.io/" target="_blank" rel="noopener">Testar limpeza de CSV grátis (50 linhas) →</a></div>
+</div></section>
+
+<section style="padding-top:0"><div class="w">
+<div class="kick">Para quem</div>
+<h2 class="serif">Para quem fecha dezembro afogado em PDF.</h2>
+<div class="quem">
+<div><h3>Contabilidade</h3><p>Extratos, guias e relatórios de clientes que chegam em PDF e precisam virar lançamento.</p></div>
+<div><h3>Condomínios</h3><p>Prestação de contas, boletos e inadimplência organizados numa planilha só.</p></div>
+<div><h3>Imobiliárias</h3><p>Contratos, repasses e cadastros com duplicata e telefone fora do padrão.</p></div>
+<div><h3>Construtoras</h3><p>Orçamentos e medições em PDF transformados em planilha editável.</p></div>
+</div>
+</div></section>
+
+<section style="background:var(--papel2)"><div class="w">
+<div class="kick">Seus dados</div>
+<h2 class="serif">Seu arquivo fica comigo.</h2>
+<div class="conf">
+<div><div class="ic">⌂</div><h3>Processamento local</h3><p>A leitura roda no meu computador. O conteúdo não passa por conversor online nem por serviço de IA.</p></div>
+<div><div class="ic">⌫</div><h3>Apagado em 30 dias</h3><p>Depois da entrega, o original e a planilha são apagados em até 30 dias, ou antes se você pedir.</p></div>
+<div><div class="ic">✓</div><h3>Nada inventado</h3><p>O que não dá para ler vem marcado como ilegível. Nunca preencho no chute.</p></div>
+</div>
+</div></section>
+
+<section id="perguntas"><div class="w">
+<div class="kick">Perguntas</div>
+<h2 class="serif" style="margin-bottom:34px">Antes de mandar.</h2>
+<details><summary>E se o PDF for foto ou escaneado?</summary><p>Funciona quando a imagem está legível. Mando a amostra antes, então você vê a qualidade sem pagar. Manuscrito e foto tremida ficam fora do pacote do dia.</p></details>
+<details><summary>Como pago?</summary><p>Pix, depois de aprovar a amostra. O trabalho completo começa quando o pagamento aparece. Você recebe recibo.</p></details>
+<details><summary>E se tiver erro na planilha?</summary><p>Uma revisão está incluída. Aponte o que não bateu e eu corrijo sem custo.</p></details>
+<details><summary>Posso mandar documento com dado pessoal?</summary><p>A amostra pode ser uma página sem dado sensível. Se o arquivo tiver dado pessoal, combinamos o tratamento no WhatsApp antes de você enviar o restante.</p></details>
+<details><summary>Atende fora de Belém?</summary><p>Sim. Tudo é feito online, para qualquer cidade.</p></details>
+</div></section>
+
+<section id="pedir" style="padding-top:0"><div class="w form">
+<div>
+<div class="kick">Amostra grátis</div>
+<h2 class="serif">Mande 1 página no WhatsApp.</h2>
+<p class="lead">Respondo em até 30 minutos no horário comercial, com a amostra. Sem o arquivo agora, descreva o pedido no formulário.</p>
+<div class="ctas"><a class="bt p" data-zap href="#pedir">Abrir o WhatsApp →</a></div>
+<div class="en"><b>English.</b> PDF to Excel the same day. Free 1-page sample in 30 minutes. The day package is US$ 28. Use the button above and write in English.</div>
+</div>
+<form id="f" novalidate>
+<label for="nome">Nome e empresa</label><input id="nome" name="nome" required maxlength="120" autocomplete="name">
+<label for="contato">E-mail ou WhatsApp</label><input id="contato" name="contato" required maxlength="160" autocomplete="email">
+<div class="duo">
+<div><label for="servico">Serviço</label><select id="servico" name="servico">
+<option>Pacote do dia (R$ 120)</option><option>Passou do pacote, quero orçamento</option><option>Não sei ainda</option></select></div>
+<div><label for="volume">Quantidade</label><input id="volume" name="volume" maxlength="120" placeholder="ex.: 8 páginas"></div>
+</div>
+<label for="descricao">O que você quer receber</label><textarea id="descricao" name="descricao" required maxlength="3000" placeholder="ex.: extrato do banco em PDF, quero data, descrição e valor em colunas"></textarea>
+<input class="isca" name="site" tabindex="-1" autocomplete="off" aria-hidden="true">
+<button class="bt p" type="submit">Pedir amostra grátis →</button>
+<div id="msg" role="status"></div>
+<p class="priv">O arquivo vai no WhatsApp. Aqui é só o pedido, sem anexo. Seus dados servem só para eu responder.</p>
+</form>
+</div></section>
+
+<footer><div class="w"><span>Vinícius Freire · engenharia de dados · Belém-PA · <a href="../">resonanza.com.br</a></span><span><a data-zap href="#pedir">WhatsApp (91) 99287-5776</a> · <a href="mailto:vpaes.freire02@gmail.com?subject=Pedido%20de%20amostra">vpaes.freire02@gmail.com</a></span></div></footer>
+
+<script>
+const ZAP="https://wa.me/5591992875776?text="+encodeURIComponent("Oi, Vinícius. Quero a amostra grátis do pacote de R$ 120. Vou mandar 1 página ou 50 linhas nesta conversa.");
+document.querySelectorAll("[data-zap]").forEach(a=>{a.href=ZAP;});
+// Cloud Quote API (Live Azure Container App in Sao Paulo) — zero dependency on personal MacBook
+const CLOUD_ENDPOINT="https://plani-limpa.delightfulpond-12f095df.brazilsouth.azurecontainerapps.io/api/orcamento";
+const REF=new URLSearchParams(location.search).get("ref")||"resonanza-dados";
+const f=document.getElementById("f"),msg=document.getElementById("msg");
+f.addEventListener("submit",async e=>{
+  e.preventDefault();
+  const d=new FormData(f);
+  if(REF)d.set("ref",REF);
+  if(d.get("nome").trim().length<2||d.get("contato").trim().length<6||d.get("descricao").trim().length<5){msg.textContent="Preencha nome, contato e o que você quer receber.";return}
+  const b=f.querySelector("button");b.disabled=true;msg.textContent="Enviando…";
+  const summary=`Nome: ${d.get("nome")}\nContato: ${d.get("contato")}\nServiço: ${d.get("servico")}\nQuantidade: ${d.get("volume")}${REF?`\nCanal: ${REF}`:""}\n\n${d.get("descricao")}`;
+  try{
+    if(!CLOUD_ENDPOINT)throw 0;
+    const r=await fetch(CLOUD_ENDPOINT,{method:"POST",headers:{"Content-Type":"application/x-www-form-urlencoded"},body:new URLSearchParams(d)});
+    if(r.ok){f.reset();msg.innerHTML="<b>Recebido.</b> Respondo em até 30 minutos no horário comercial."}
+    else throw 0;
+  }catch(_){
+    const t=encodeURIComponent(summary);
+    const waUrl="https://wa.me/5591992875776?text="+t;
+    msg.innerHTML=`Envie direto com um clique: <a href="${waUrl}" target="_blank" rel="noopener"><b>WhatsApp</b></a> ou <a href="mailto:vpaes.freire02@gmail.com?subject=Pedido%20de%20amostra&body=${t}"><b>E-mail</b></a>.`;
+  }finally{b.disabled=false}
+});
+</script>
+</body>
+</html>

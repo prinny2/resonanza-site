@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>PDF vira planilha hoje · Vinícius Freire · ResonAnza Dados</title>
+<title>PDF para Excel e limpeza de planilhas · ResonAnza Dados</title>
 <meta name="description" content="PDF vira Excel no mesmo dia. Amostra grátis de 1 página no WhatsApp, em 30 minutos. Pacote de R$ 120 no Pix, entrega em até 6 horas. Belém-PA, atendimento em todo o Brasil.">
 <link rel="icon" type="image/png" href="../favicon.png">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
@@ -121,23 +121,63 @@ footer .w{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 *{min-width:0}
 @media(max-width:880px){.hero,.oferta,.form{grid-template-columns:1fr}.vis{grid-template-columns:1fr;justify-items:center}.seta{transform:rotate(90deg)}.prova .w,.quem{grid-template-columns:1fr 1fr}.passos,.cards,.conf{grid-template-columns:1fr}.oferta{padding:34px}.preco .v{font-size:88px}nav .links{display:none}section{padding:70px 0}.prova div div:nth-child(3){border-left:0}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto}}
+.marca,.geo{display:inline-flex;align-items:center;min-height:44px;text-decoration:none}
+.marca{gap:6px;font:600 20px/1 system-ui;letter-spacing:-.04em}
+.marca span{color:var(--verde)}
+.geo{font-size:14px;font-weight:600;color:var(--verde)}
+.geo:hover{text-decoration:underline}
+nav{border-bottom:1px solid var(--linha);gap:12px;flex-wrap:wrap}
+.skip:not(:focus){position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+:focus-visible{outline:3px solid var(--verde);outline-offset:4px}
+.oferta :focus-visible{outline-color:white}
+.bt{line-height:1.3;text-align:center;justify-content:center}
+.xls,.pdf{max-width:100%}
+[aria-invalid=true]{border-color:#9f351e}
+@media(max-width:560px){
+  .w{padding-inline:16px}
+  nav{padding:10px 0}
+  .marca{font-size:17px}
+  .marca img{width:24px;height:24px}
+  .geo{font-size:13px}
+  .hero{padding:32px 0;gap:24px}
+  .ctas{margin-top:20px}
+  .bt{width:100%;padding:13px 10px}
+  .sub{font-size:17px}
+  .duo,.quem{grid-template-columns:1fr}
+  form,.oferta{padding:20px 16px}
+  .xls th,.xls td{padding:8px 5px}
+  .xls table{font-size:12px}
+  .xls .rod{line-height:1.4}
+  .prova div div{padding:16px 10px}
+  .prova .n{font-size:40px}
+  section{padding:44px 0}
+  .form,.oferta{gap:24px}
+  footer{overflow-wrap:anywhere}
+}
 </style>
 </head>
 <body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
 <div class="w">
-<nav><div class="marca">Vinícius Freire <span>· dados</span></div>
-<div class="links"><a href="#como">Como funciona</a><a href="#precos">Fora do pacote</a><a href="#perguntas">Perguntas</a><a href="#pedir">Pedir amostra</a><a href="../">ResonAnza</a></div></nav>
+<nav aria-label="Serviços de dados">
+<a class="marca" href="../"><img src="../favicon.png" alt="" width="30" height="30">ResonAnza <span>Dados</span></a>
+<div class="links"><a href="#como">Como funciona</a><a href="#precos">Fora do pacote</a><a href="#perguntas">Perguntas</a><a href="#pedir">Pedir amostra</a></div>
+<a class="geo" href="../servicos/?lang=pt">Geociências</a>
+</nav>
+</div>
+<main id="conteudo">
+<div class="w">
 
 <header class="hero">
 <div>
 <div class="kick">Belém-PA · atendimento em todo o Brasil</div>
-<h1 class="serif">Seu PDF vira planilha <em>hoje.</em></h1>
-<p class="sub">Extrato, relatório, nota e tabela travada em PDF viram Excel limpo, conferido e pronto para usar. Sem digitar nada de novo.</p>
-<div class="ctas"><a class="bt p" data-zap href="#pedir">Quero a amostra no WhatsApp →</a><a class="bt s" href="#oferta">Ver o pacote de R$ 120</a></div>
+<h1 class="serif">Do PDF ao <em>Excel.</em></h1>
+<p class="sub">Envie uma página de extrato, nota ou relatório. Confira a amostra grátis antes de pedir a planilha completa.</p>
+<div class="ctas"><a class="bt p" data-zap href="#pedir">Pedir amostra no WhatsApp →</a><a class="bt s" href="#oferta">Ver pacote de R$ 120</a></div>
 <p class="nota">Amostra de 1 página ou 50 linhas em até 30 minutos, antes de qualquer pagamento. WhatsApp <a data-zap href="#pedir">(91) 99287-5776</a>.</p>
 </div>
 <div>
-<div class="vis" aria-label="Teste real: cinco recibos digitalizados viraram uma planilha, 25 de 25 campos">
+<div class="vis" role="group" aria-label="Teste real: cinco recibos digitalizados viraram uma planilha, 25 de 25 campos">
 <div class="pdf"><div class="t"><span>recibo_01.pdf</span><span>teste</span></div>
 <p class="loja">Papelaria Aurora</p>
 <p class="meta">11.222.333/0001-81<br>01/12/2026</p>
@@ -203,12 +243,12 @@ footer .w{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 <div class="kick">Se passar do pacote</div>
 <h2 class="serif">Eu orço antes de começar.</h2>
 <p class="lead">Mais de 8 páginas, mais de 2.000 linhas, tabela torta, várias bases ou um script. O valor fecha antes de eu mexer no arquivo. O pacote do dia continua R$ 120.</p>
-<div class="ctas"><a class="bt p" data-zap href="#pedir">Mandar o arquivo no WhatsApp →</a><a class="bt s" href="https://plani-limpa.delightfulpond-12f095df.brazilsouth.azurecontainerapps.io/" target="_blank" rel="noopener">Testar limpeza de CSV grátis (50 linhas) →</a></div>
+<div class="ctas"><a class="bt p" data-zap href="#pedir">Mandar o arquivo no WhatsApp →</a><a class="bt s" data-csv href="https://plani-limpa.delightfulpond-12f095df.brazilsouth.azurecontainerapps.io/" target="_blank" rel="noopener">Testar limpeza de CSV grátis (50 linhas) →</a></div>
 </div></section>
 
 <section style="padding-top:0"><div class="w">
 <div class="kick">Para quem</div>
-<h2 class="serif">Para quem fecha dezembro afogado em PDF.</h2>
+<h2 class="serif">O que você pode organizar.</h2>
 <div class="quem">
 <div><h3>Contabilidade</h3><p>Extratos, guias e relatórios de clientes que chegam em PDF e precisam virar lançamento.</p></div>
 <div><h3>Condomínios</h3><p>Prestação de contas, boletos e inadimplência organizados numa planilha só.</p></div>
@@ -243,7 +283,7 @@ footer .w{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 <h2 class="serif">Mande 1 página no WhatsApp.</h2>
 <p class="lead">Respondo em até 30 minutos no horário comercial, com a amostra. Sem o arquivo agora, descreva o pedido no formulário.</p>
 <div class="ctas"><a class="bt p" data-zap href="#pedir">Abrir o WhatsApp →</a></div>
-<div class="en"><b>English.</b> PDF to Excel the same day. Free 1-page sample in 30 minutes. The day package is US$ 28. Use the button above and write in English.</div>
+<div class="en" lang="en"><b>English.</b> PDF to Excel the same day. Free 1-page sample in 30 minutes. The day package is US$ 28. Use the button above and write in English.</div>
 </div>
 <form id="f" novalidate>
 <label for="nome">Nome e empresa</label><input id="nome" name="nome" required maxlength="120" autocomplete="name">
@@ -261,31 +301,57 @@ footer .w{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 </form>
 </div></section>
 
-<footer><div class="w"><span>Vinícius Freire · engenharia de dados · Belém-PA · <a href="../">resonanza.com.br</a></span><span><a data-zap href="#pedir">WhatsApp (91) 99287-5776</a> · <a href="mailto:vpaes.freire02@gmail.com?subject=Pedido%20de%20amostra">vpaes.freire02@gmail.com</a></span></div></footer>
+</main>
+<footer><div class="w"><span>ResonAnza Dados · Vinícius Freire · engenharia de dados · Belém-PA · <a href="../">resonanza.com.br</a></span><span><a data-zap href="#pedir">WhatsApp (91) 99287-5776</a> · <a href="mailto:vpaes.freire02@gmail.com?subject=Pedido%20de%20amostra">vpaes.freire02@gmail.com</a></span></div></footer>
 
 <script>
-const ZAP="https://wa.me/5591992875776?text="+encodeURIComponent("Oi, Vinícius. Quero a amostra grátis do pacote de R$ 120. Vou mandar 1 página ou 50 linhas nesta conversa.");
+const ref = (new URLSearchParams(location.search).get("ref") || "").replace(/[^a-zA-Z0-9_-]/g,"").slice(0,40);
+if (ref) {
+  for (const link of document.querySelectorAll("[data-csv], .geo")) {
+    const url = new URL(link.href);
+    url.searchParams.set("ref", ref);
+    link.href = url.href;
+  }
+}
+const ZAP="https://wa.me/5591992875776?text="+encodeURIComponent("Oi, Vinícius. Quero a amostra grátis do pacote de R$ 120. Vou mandar 1 página ou 50 linhas nesta conversa." + (ref ? " Canal: " + ref : ""));
 document.querySelectorAll("[data-zap]").forEach(a=>{a.href=ZAP;});
 // Cloud Quote API (Live Azure Container App in Sao Paulo) — zero dependency on personal MacBook
 const CLOUD_ENDPOINT="https://plani-limpa.delightfulpond-12f095df.brazilsouth.azurecontainerapps.io/api/orcamento";
-const REF=new URLSearchParams(location.search).get("ref")||"resonanza-dados";
+const REF=ref || "resonanza-dados";
 const f=document.getElementById("f"),msg=document.getElementById("msg");
 f.addEventListener("submit",async e=>{
   e.preventDefault();
-  const d=new FormData(f);
-  if(REF)d.set("ref",REF);
-  if(d.get("nome").trim().length<2||d.get("contato").trim().length<6||d.get("descricao").trim().length<5){msg.textContent="Preencha nome, contato e o que você quer receber.";return}
-  const b=f.querySelector("button");b.disabled=true;msg.textContent="Enviando…";
+  const b=f.querySelector("button");
+  if (b.disabled) return;
+  for (const [id,min,hint] of [
+    ["nome",2,"Informe seu nome com pelo menos 2 caracteres."],
+    ["contato",6,"Informe um e-mail ou WhatsApp com DDD."],
+    ["descricao",5,"Descreva o que precisa receber em pelo menos 5 caracteres."]
+  ]) {
+    const field = f.elements.namedItem(id);
+    field.removeAttribute("aria-invalid");
+    if (field.value.trim().length < min) {
+      msg.textContent = hint;
+      field.setAttribute("aria-invalid","true");
+      field.setAttribute("aria-describedby","msg");
+      field.focus();
+      return;
+    }
+  }
+  const d = new FormData(f);
+  d.set("ref",REF);
+  b.disabled=true;
+  msg.textContent="Enviando…";
   const summary=`Nome: ${d.get("nome")}\nContato: ${d.get("contato")}\nServiço: ${d.get("servico")}\nQuantidade: ${d.get("volume")}${REF?`\nCanal: ${REF}`:""}\n\n${d.get("descricao")}`;
   try{
     if(!CLOUD_ENDPOINT)throw 0;
     const r=await fetch(CLOUD_ENDPOINT,{method:"POST",headers:{"Content-Type":"application/x-www-form-urlencoded"},body:new URLSearchParams(d)});
-    if(r.ok){f.reset();msg.innerHTML="<b>Recebido.</b> Respondo em até 30 minutos no horário comercial."}
+    if(r.ok && (await r.json()).ok){f.reset();msg.innerHTML="<b>Recebido.</b> Respondo em até 30 minutos no horário comercial."}
     else throw 0;
   }catch(_){
     const t=encodeURIComponent(summary);
     const waUrl="https://wa.me/5591992875776?text="+t;
-    msg.innerHTML=`Envie direto com um clique: <a href="${waUrl}" target="_blank" rel="noopener"><b>WhatsApp</b></a> ou <a href="mailto:vpaes.freire02@gmail.com?subject=Pedido%20de%20amostra&body=${t}"><b>E-mail</b></a>.`;
+    msg.innerHTML=`Não foi possível confirmar o envio. Fale comigo pelo <a href="${waUrl}" target="_blank" rel="noopener"><b>WhatsApp</b></a> ou <a href="mailto:vpaes.freire02@gmail.com?subject=Pedido%20de%20amostra&body=${t}"><b>E-mail</b></a>.`;
   }finally{b.disabled=false}
 });
 </script>

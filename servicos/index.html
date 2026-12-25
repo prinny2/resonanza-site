@@ -41,6 +41,12 @@ var l=q||localStorage.getItem('rz-lang')||'';if(l==='pt')document.documentElemen
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../assets/site.css">
+<style>
+.service-links{display:flex;gap:12px 18px;flex-wrap:wrap;align-items:center;margin-top:24px}
+.service-links a:last-child{font-size:15px;text-underline-offset:4px}
+.menu .menu-p{max-height:calc(100dvh - 76px);overflow-y:auto}
+@media(max-width:1200px){.nav{display:none}.tools{margin-left:auto}.menu{display:block!important}}
+</style>
 </head>
 <body>
 <a class="skip" href="#main" data-pt="Pular para o conteúdo">Skip to content</a>
@@ -63,9 +69,13 @@ var l=q||localStorage.getItem('rz-lang')||'';if(l==='pt')document.documentElemen
 <section class="ph"><div class="wrap">
  <nav class="crumbs" aria-label="Breadcrumb" data-pt-aria="Trilha de navegação"><a href="../" data-pt="Início">Home</a> <span aria-hidden="true">/</span> <span data-pt="Serviços">Services</span></nav>
  <span class="eyebrow" data-pt="Serviços e entregas" style="margin-top:18px">Services and deliverables</span>
- <h1 data-pt="O que é possível &lt;em&gt;contratar&lt;/em&gt; e o que cada entrega é.">What you can <em>contract</em>, and what each deliverable is.</h1>
- <p class="lead" data-pt="Toda entrega parte de registros públicos, guarda o arquivo e a página de origem de cada valor e declara a incerteza. Um piloto cobre um campo, com escopo e critérios de aceitação acordados antes do início do trabalho.">Every deliverable is built from public records, keeps the source file and page of each value, and states its uncertainty. A pilot covers one field, with scope and acceptance criteria agreed before the work starts.</p>
- <p style="margin-top:16px"><a class="btn s" href="../dados/" data-evt="hero_dados" data-pt="Precisa de PDF para planilha? Ver Serviços de dados">Need PDF-to-spreadsheet today? See Data services</a></p>
+ <h1 data-pt="Quais &lt;em&gt;poços&lt;/em&gt; verificar primeiro?">Which <em>wells</em> should you check first?</h1>
+ <p class="lead" data-pt="Cruzamos registros públicos de poços de petróleo e de água para orientar a verificação em campo. Cada entrega mostra a origem dos dados, as lacunas e o grau de incerteza.">We compare public oil and water well records to help plan field checks. Each deliverable shows where the data came from, what is missing and how uncertain the results are.</p>
+ <div class="service-links">
+  <a class="btn p" href="#entregas" data-pt="Ver as seis entregas">Explore six deliverables</a>
+  <a class="btn s" href="#piloto" data-pt="Planejar um piloto">Plan a pilot</a>
+  <a href="../dados/" data-evt="hero_dados" data-pt="PDF para Excel e limpeza de planilhas →">PDF to Excel and spreadsheet cleanup →</a>
+ </div>
  <p style="margin-top:16px"><span class="refdate"><span data-pt="Data de referência">Reference date</span> <b data-pt="16/12/2026">16 Dec 2026</b></span></p>
 </div></section>
 
@@ -171,5 +181,9 @@ var l=q||localStorage.getItem('rz-lang')||'';if(l==='pt')document.documentElemen
  </div>
 </footer>
 <script src="../assets/site.js" defer></script>
+<script>
+const ref = (new URLSearchParams(location.search).get("ref") || "").replace(/[^a-zA-Z0-9_-]/g,"").slice(0,40);
+if (ref) document.querySelectorAll('a[href="../dados/"]').forEach(a => { a.search = "?ref=" + ref; });
+</script>
 </body>
 </html>
